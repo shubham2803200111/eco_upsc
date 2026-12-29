@@ -1,0 +1,1289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UPSC Environment &amp; Ecology PYQ Quiz (Q1–Q300, 1995–2026)</title>
+<style>
+  :root {
+    --navy-900: #0f172a;
+    --navy-800: #1e293b;
+    --navy-700: #334155;
+    --amber-600: #d97706;
+    --amber-500: #f59e0b;
+    --amber-100: #fef3c7;
+    --amber-50: #fffbeb;
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --border: #e2e8f0;
+    --text: #0f172a;
+    --muted: #64748b;
+    --green-500: #10b981;
+    --green-600: #059669;
+    --green-50: #ecfdf5;
+    --green-200: #a7f3d0;
+    --red-500: #ef4444;
+    --red-600: #dc2626;
+    --red-50: #fef2f2;
+    --red-200: #fecaca;
+    --purple-600: #9333ea;
+    --purple-700: #7e22ce;
+    --purple-100: #f3e8ff;
+    --purple-50: #faf5ff;
+    --indigo-600: #4f46e5;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  header {
+    background: var(--navy-900);
+    color: #ffffff;
+    border-bottom: 3px solid var(--amber-600);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.18);
+  }
+  .header-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 14px 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand h1 { font-size: 1.15rem; font-weight: 800; letter-spacing: -0.01em; }
+  .brand h1 span { color: var(--amber-500); }
+  .brand p { font-size: 0.74rem; color: #cbd5e1; margin-top: 2px; }
+  .header-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .save-pill {
+    font-size: 0.74rem;
+    background: var(--navy-800);
+    border: 1px solid #334155;
+    color: #fde68a;
+    padding: 6px 12px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .save-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green-500); display: inline-block; }
+
+  button { font-family: inherit; cursor: pointer; border: none; transition: all 0.16s ease; }
+  button:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn {
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .btn-amber { background: var(--amber-600); color: #fff; }
+  .btn-amber:hover:not(:disabled) { background: #b45309; }
+  .btn-red { background: var(--red-500); color: #fff; }
+  .btn-red:hover:not(:disabled) { background: var(--red-600); }
+  .btn-navy { background: var(--navy-800); color: #fff; }
+  .btn-navy:hover:not(:disabled) { background: var(--navy-900); }
+  .btn-light { background: #f1f5f9; color: var(--navy-800); border: 1px solid var(--border); }
+  .btn-light:hover:not(:disabled) { background: #e2e8f0; }
+  .btn-clear { background: #fff; color: var(--navy-700); border: 1px solid #cbd5e1; }
+  .btn-clear:hover:not(:disabled) { background: var(--red-50); color: var(--red-600); border-color: var(--red-500); }
+  .btn-review { background: var(--purple-50); color: var(--purple-600); border: 1.5px solid #d8b4fe; }
+  .btn-review:hover:not(:disabled) { background: var(--purple-100); border-color: var(--purple-600); }
+  .btn-review.is-marked { background: var(--purple-600); color: #fff; border-color: var(--purple-600); }
+
+  main { max-width: 1280px; width: 100%; margin: 0 auto; padding: 20px 16px 32px; flex: 1; }
+  .tabs { display: flex; gap: 24px; border-bottom: 1px solid var(--border); margin-bottom: 20px; }
+  .tab-btn {
+    background: transparent;
+    padding: 0 2px 12px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--muted);
+    border-bottom: 3px solid transparent;
+    margin-bottom: -1px;
+  }
+  .tab-btn:hover { color: var(--navy-900); }
+  .tab-btn.active { color: var(--navy-900); font-weight: 700; border-bottom-color: var(--amber-600); }
+
+  .quiz-layout { display: grid; grid-template-columns: 1fr; gap: 20px; align-items: start; }
+  @media (min-width: 1024px) { .quiz-layout { grid-template-columns: 1fr 340px; } }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+  }
+  .filters-card { margin-bottom: 18px; }
+  .filters-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 14px; }
+  @media (min-width: 640px) { .filters-grid { grid-template-columns: 2fr 1fr; } }
+  label.field-label {
+    display: block;
+    font-size: 0.68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+    margin-bottom: 4px;
+  }
+  select {
+    width: 100%;
+    padding: 9px 12px;
+    font-size: 0.85rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: var(--bg);
+    color: var(--text);
+    outline: none;
+  }
+  select:focus { border-color: var(--amber-600); box-shadow: 0 0 0 2px rgba(217, 119, 6, 0.18); }
+
+  .stats-strip {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 8px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 8px;
+    text-align: center;
+  }
+  @media (max-width: 640px) { .stats-strip { grid-template-columns: repeat(3, 1fr); } }
+  .stat-item .label { font-size: 0.65rem; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+  .stat-item .val { font-size: 1.05rem; font-weight: 800; margin-top: 2px; }
+  .c-navy { color: var(--navy-900); }
+  .c-green { color: var(--green-500); }
+  .c-red { color: var(--red-500); }
+  .c-amber { color: var(--amber-600); }
+  .c-purple { color: var(--purple-600); }
+
+  .q-meta { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 14px; }
+  .badges { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .badge { font-size: 0.72rem; font-weight: 600; padding: 4px 10px; border-radius: 999px; display: inline-block; }
+  .badge-ch { background: var(--navy-800); color: #fff; }
+  .badge-yr { background: var(--amber-100); color: #92400e; border: 1px solid #fcd34d; }
+  .badge-prov { background: var(--amber-500); color: #fff; font-weight: 700; }
+  .badge-disp { background: #64748b; color: #fff; font-weight: 700; }
+  .badge-drop { background: #334155; color: #fde68a; font-weight: 700; }
+  .badge-review { background: var(--purple-600); color: #fff; font-weight: 700; }
+  .q-counter { font-size: 0.82rem; font-weight: 600; color: var(--muted); }
+
+  .q-text {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--navy-900);
+    white-space: pre-line;
+    margin-bottom: 18px;
+    line-height: 1.62;
+  }
+
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt-btn {
+    width: 100%;
+    text-align: left;
+    padding: 13px 14px;
+    border-radius: 12px;
+    border: 2px solid var(--border);
+    background: #fff;
+    color: var(--navy-900);
+    font-size: 0.92rem;
+    font-weight: 500;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .opt-btn:hover:not(:disabled) { border-color: var(--amber-500); background: var(--amber-50); transform: translateY(-1px); }
+  .opt-key {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: #f1f5f9;
+    color: var(--navy-700);
+    font-size: 0.78rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .opt-btn.correct { background: var(--green-50); border-color: var(--green-500); color: #064e3b; }
+  .opt-btn.correct .opt-key { background: var(--green-500); color: #fff; }
+  .opt-btn.wrong { background: var(--red-50); border-color: var(--red-500); color: #7f1d1d; }
+  .opt-btn.wrong .opt-key { background: var(--red-500); color: #fff; }
+  .opt-btn.dimmed { background: #f8fafc; border-color: var(--border); color: #94a3b8; }
+
+  .feedback { margin-top: 16px; padding: 12px 14px; border-radius: 10px; font-size: 0.88rem; font-weight: 600; border: 1px solid transparent; }
+  .feedback.ok { background: var(--green-50); border-color: var(--green-200); color: #065f46; }
+  .feedback.bad { background: var(--red-50); border-color: var(--red-200); color: #991b1b; }
+  .feedback.drop { background: var(--amber-50); border-color: #fcd34d; color: #92400e; }
+
+  .exp-box {
+    margin-top: 12px;
+    padding: 14px 16px;
+    border-radius: 12px;
+    background: var(--amber-50);
+    border: 1px solid #fde68a;
+    font-size: 0.88rem;
+    color: #334155;
+    line-height: 1.65;
+    white-space: pre-line;
+  }
+  .exp-title { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: #b45309; margin-bottom: 6px; }
+
+  .q-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: 22px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+  }
+  .q-nav-mid { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .shortcuts-hint { text-align: center; font-size: 0.72rem; color: #94a3b8; margin-top: 10px; }
+  kbd { background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 4px; padding: 1px 5px; font-size: 0.7rem; color: var(--navy-700); font-family: inherit; }
+
+  .palette-aside { position: sticky; top: 88px; }
+  .palette-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .palette-head h3 { font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; }
+  .palette-toggle { background: #f1f5f9; color: var(--navy-800); border: 1px solid var(--border); font-size: 0.72rem; font-weight: 700; padding: 4px 8px; border-radius: 6px; }
+  .palette-toggle:hover { background: #e2e8f0; }
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 0.72rem;
+    color: var(--muted);
+    padding-bottom: 10px;
+    margin-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  .legend i { width: 11px; height: 11px; border-radius: 3px; display: inline-block; vertical-align: middle; margin-right: 4px; }
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(38px, 1fr));
+    gap: 6px;
+    max-height: 430px;
+    overflow-y: auto;
+    padding: 3px;
+  }
+  .pal-btn {
+    position: relative;
+    height: 32px;
+    border-radius: 7px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    background: #e2e8f0;
+    color: var(--navy-700);
+    border: 1px solid #cbd5e1;
+  }
+  .pal-btn:hover { background: #cbd5e1; }
+  .pal-btn.p-ok { background: var(--green-500); color: #fff; border-color: var(--green-600); }
+  .pal-btn.p-bad { background: var(--red-500); color: #fff; border-color: var(--red-600); }
+  .pal-btn.p-drop { background: var(--amber-600); color: #fff; border-color: #b45309; }
+  .pal-btn.p-marked { border: 2px solid var(--purple-600); box-shadow: inset 0 0 0 1px rgba(147, 51, 234, 0.25); }
+  .pal-btn.p-marked::after {
+    content: "";
+    position: absolute;
+    top: -3px;
+    right: -3px;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--purple-600);
+    border: 1.5px solid #fff;
+  }
+  .pal-btn.p-active { box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--indigo-600); z-index: 2; }
+
+  .analysis-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 20px; }
+  @media (min-width: 768px) { .analysis-cards { grid-template-columns: repeat(6, 1fr); } }
+  .an-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px; text-align: center; }
+  .an-card .lbl { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+  .an-card .num { font-size: 1.6rem; font-weight: 800; margin-top: 4px; }
+
+  .table-wrap { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; }
+  .table-head-bar {
+    background: var(--navy-900);
+    color: #fff;
+    padding: 14px 18px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+  .table-head-bar h2 { font-size: 0.98rem; font-weight: 700; }
+  .scroll-x { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+  th, td { padding: 11px 14px; border-bottom: 1px solid var(--border); text-align: left; }
+  th { background: #f1f5f9; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--navy-700); }
+  td.center, th.center { text-align: center; }
+  tr:hover td { background: #f8fafc; }
+  .prog-track { width: 140px; height: 8px; background: #e2e8f0; border-radius: 999px; overflow: hidden; }
+  .prog-fill { height: 100%; border-radius: 999px; transition: width 0.25s ease; }
+
+  .empty { text-align: center; padding: 36px 16px; }
+  .empty h3 { font-size: 1.05rem; margin-bottom: 6px; }
+  .empty p { font-size: 0.86rem; color: var(--muted); margin-bottom: 14px; }
+
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    z-index: 50;
+  }
+  .modal-box {
+    background: #fff;
+    border-radius: 16px;
+    max-width: 420px;
+    width: 100%;
+    padding: 22px;
+    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.25);
+  }
+  .modal-box h3 { font-size: 1.1rem; font-weight: 800; margin-bottom: 8px; }
+  .modal-box p { font-size: 0.88rem; color: var(--muted); margin-bottom: 18px; line-height: 1.5; }
+  .modal-actions { display: flex; justify-content: flex-end; gap: 10px; }
+
+  .hidden { display: none !important; }
+  footer { background: #fff; border-top: 1px solid var(--border); padding: 14px 16px; text-align: center; font-size: 0.75rem; color: var(--muted); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <h1>UPSC Environment &amp; Ecology <span>PYQ Quiz (Q1–Q300)</span></h1>
+      <p>1995 – 2026 &bull; Chapters 01–12 &bull; Auto-Save &amp; Mark for Review</p>
+    </div>
+    <div class="header-actions">
+      <span id="saveStatus" class="save-pill"><span class="save-dot"></span> Saved locally</span>
+      <button class="btn btn-amber" onclick="openResetModal('category')">Reattempt Category</button>
+      <button class="btn btn-red" onclick="openResetModal('all')">Reattempt Full Quiz</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="tabs">
+    <button id="tab-quiz" class="tab-btn active" onclick="switchTab('quiz')">Quiz</button>
+    <button id="tab-analysis" class="tab-btn" onclick="switchTab('analysis')">Detailed Analysis</button>
+  </div>
+
+  <section id="section-quiz" class="quiz-layout">
+    <div>
+      <div class="card filters-card">
+        <div class="filters-grid">
+          <div>
+            <label class="field-label" for="categorySelect">Filter by Chapter / Category</label>
+            <select id="categorySelect" onchange="filterQuestions()">
+              <option value="All">All Chapters (300 Questions)</option>
+            </select>
+          </div>
+          <div>
+            <label class="field-label" for="statusSelect">Status Filter</label>
+            <select id="statusSelect" onchange="filterQuestions()">
+              <option value="All">All</option>
+              <option value="Unattempted">Unattempted</option>
+              <option value="Attempted">Attempted</option>
+              <option value="Correct">Correct</option>
+              <option value="Incorrect">Incorrect</option>
+              <option value="Marked">Marked for Review</option>
+            </select>
+          </div>
+        </div>
+        <div class="stats-strip">
+          <div class="stat-item"><div class="label">Matching</div><div id="stat-total" class="val c-navy">300</div></div>
+          <div class="stat-item"><div class="label">Attempted</div><div id="stat-answered" class="val c-navy">0/300</div></div>
+          <div class="stat-item"><div class="label">Correct</div><div id="stat-correct" class="val c-green">0</div></div>
+          <div class="stat-item"><div class="label">Incorrect</div><div id="stat-wrong" class="val c-red">0</div></div>
+          <div class="stat-item"><div class="label">Marked</div><div id="stat-marked" class="val c-purple">0</div></div>
+          <div class="stat-item"><div class="label">Accuracy</div><div id="stat-accuracy" class="val c-amber">0%</div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div id="empty-state" class="empty hidden">
+          <h3>No questions match this filter</h3>
+          <p>Switch the status filter back to "All" or choose another chapter.</p>
+          <button class="btn btn-navy" onclick="resetFilters()">Show All Questions</button>
+        </div>
+
+        <div id="active-question">
+          <div class="q-meta">
+            <div class="badges">
+              <span id="q-category" class="badge badge-ch">Chapter</span>
+              <span id="q-year" class="badge badge-yr">Year</span>
+              <span id="q-provisional" class="badge badge-prov hidden">Provisional 2026 Key</span>
+              <span id="q-disputed" class="badge badge-disp hidden">Disputed Key</span>
+              <span id="q-dropped" class="badge badge-drop hidden">Dropped by UPSC</span>
+              <span id="q-review-badge" class="badge badge-review hidden">&#9733; Marked for Review</span>
+            </div>
+            <span id="q-counter" class="q-counter">Q1 (1 of 300)</span>
+          </div>
+
+          <div id="q-text" class="q-text"></div>
+          <div id="options-container" class="options"></div>
+          <div id="feedback-banner" class="feedback hidden"></div>
+          <div id="explanation-box" class="exp-box hidden">
+            <div class="exp-title">Explanation (From PDF Answer Key)</div>
+            <div id="explanation-text"></div>
+          </div>
+
+          <div class="q-nav">
+            <button id="btn-prev" class="btn btn-light" onclick="prevQuestion()">&larr; Previous</button>
+            <div class="q-nav-mid">
+              <button id="btn-review" class="btn btn-review" onclick="toggleMarkReview()">&#9734; Mark for Review</button>
+              <button id="btn-clear" class="btn btn-clear" onclick="clearCurrentOption()">Clear Option</button>
+            </div>
+            <button id="btn-next" class="btn btn-navy" onclick="nextQuestion()">Next &rarr;</button>
+          </div>
+          <p class="shortcuts-hint">
+            Shortcuts: <kbd>1</kbd>–<kbd>4</kbd> or <kbd>A</kbd>–<kbd>D</kbd> select &bull; <kbd>M</kbd> mark for review &bull; <kbd>&larr;</kbd> / <kbd>&rarr;</kbd> navigate
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <aside class="palette-aside">
+      <div class="card">
+        <div class="palette-head">
+          <h3>Question Palette (1–300)</h3>
+          <button id="palette-toggle-btn" class="palette-toggle" onclick="togglePalette()">Hide</button>
+        </div>
+        <div id="palette-body">
+          <div class="legend">
+            <span><i style="background:#10b981;"></i>Correct</span>
+            <span><i style="background:#ef4444;"></i>Incorrect</span>
+            <span><i style="background:#e2e8f0;border:1px solid #cbd5e1;"></i>Unattempted</span>
+            <span><i style="background:#9333ea;border-radius:50%;"></i>Marked</span>
+          </div>
+          <div id="palette-container" class="palette-grid"></div>
+          <div style="margin-top:12px;padding-top:10px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;">
+            <button style="background:none;color:var(--purple-600);font-weight:700;font-size:0.78rem;" onclick="showMarkedOnly()">Review Marked &rarr;</button>
+            <button style="background:none;color:var(--amber-600);font-weight:700;font-size:0.8rem;" onclick="switchTab('analysis')">Detailed Analysis &rarr;</button>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </section>
+
+  <section id="section-analysis" class="hidden">
+    <div class="analysis-cards">
+      <div class="an-card"><div class="lbl">Total</div><div id="an-total" class="num c-navy">300</div></div>
+      <div class="an-card"><div class="lbl">Attempted</div><div id="an-attempted" class="num c-navy">0</div></div>
+      <div class="an-card"><div class="lbl">Correct</div><div id="an-correct" class="num c-green">0</div></div>
+      <div class="an-card"><div class="lbl">Incorrect</div><div id="an-wrong" class="num c-red">0</div></div>
+      <div class="an-card"><div class="lbl">Marked</div><div id="an-marked" class="num c-purple">0</div></div>
+      <div class="an-card"><div class="lbl">Accuracy %</div><div id="an-accuracy" class="num c-amber">0%</div></div>
+    </div>
+
+    <div class="table-wrap">
+      <div class="table-head-bar">
+        <h2>Chapter-wise Performance Breakdown (Chapters 01–12)</h2>
+        <button class="btn btn-red" onclick="openResetModal('all')">Reattempt Full Quiz</button>
+      </div>
+      <div class="scroll-x">
+        <table>
+          <thead>
+            <tr>
+              <th>Chapter / Category</th>
+              <th class="center">Total</th>
+              <th class="center">Attempted</th>
+              <th class="center">Correct</th>
+              <th class="center">Incorrect</th>
+              <th class="center">Marked</th>
+              <th class="center">Accuracy</th>
+              <th>Progress</th>
+            </tr>
+          </thead>
+          <tbody id="analysis-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="resetModal" class="modal-backdrop hidden">
+  <div class="modal-box">
+    <h3 id="modalTitle">Reattempt Quiz?</h3>
+    <p id="modalMessage">Are you sure you want to clear your saved answers and start fresh?</p>
+    <div class="modal-actions">
+      <button class="btn btn-light" onclick="closeResetModal()">Cancel</button>
+      <button class="btn btn-red" onclick="confirmReset()">Yes, Clear &amp; Reattempt</button>
+    </div>
+  </div>
+</div>
+
+<footer>
+  UPSC Prelims Environment &amp; Ecology PYQ Quiz (1995–2026) &bull; Q1–Q300 &bull; Auto-Saved Locally
+</footer>
+
+<script>
+const C = [
+  "Ch 01: Ecology and Ecosystem Basics",
+  "Ch 02: Energy Flow, Food Chains, Productivity and Nutrient Cycles",
+  "Ch 03: Wetlands, Mangroves, Coral Reefs and Aquatic Ecosystems",
+  "Ch 04: Forests, Grasslands, Deserts and Terrestrial Biomes",
+  "Ch 05: Biodiversity: Levels, Hotspots, Threats and Conservation",
+  "Ch 06: Species in Focus: Animals, Plants and Their Status",
+  "Ch 07: Protected Areas, Tiger Reserves, Biosphere Reserves and Ramsar Sites",
+  "Ch 08: Air Pollution",
+  "Ch 09: Water and Soil Pollution, Waste and Hazardous Substances",
+  "Ch 10: Climate Change Science, Ozone Depletion and Impacts",
+  "Ch 11: Climate Action: Mitigation, Carbon Markets, Negotiations and India's Policy",
+  "Ch 12: Renewable Energy and Clean Fuels"
+];
+
+const questions = [
+  // Ch 01 (Q1-Q13)
+  {id:1,year:"2024",category:C[0],q:"Which one of the following shows a unique relationship with an insect that has coevolved with it and that is the only insect that can pollinate this tree?",options:{a:"Fig",b:"Mahua",c:"Sandalwood",d:"Silk cotton"},answer:"a",explanation:"Each fig species is pollinated by its own species of fig wasp. The female wasp enters the closed fig inflorescence (syconium), pollinates the tiny flowers inside and lays her eggs there; the young develop in the fig and carry pollen out to the next one. Neither partner can reproduce without the other, a textbook case of coevolution and obligate mutualism. Mahua, sandalwood and silk cotton are pollinated by bats, birds or many kinds of insects."},
+  {id:2,year:"2023",category:C[0],q:"Consider the following statements:\n1. Some microorganisms can grow in environments with temperature above the boiling point of water.\n2. Some microorganisms can grow in environments with temperature below the freezing point of water.\n3. Some microorganisms can grow in highly acidic environment with a pH below 3.\nHow many of the above statements are correct?",options:{a:"Only one",b:"Only two",c:"All three",d:"None"},answer:"c",explanation:"All three statements are correct.\nHyperthermophiles such as Pyrolobus and Methanopyrus grow above 100°C near deep-sea hydrothermal vents, where pressure keeps water liquid.\nPsychrophiles grow below 0°C in sea ice, glaciers and permafrost, using antifreeze proteins and flexible enzymes.\nAcidophiles such as Picrophilus and Ferroplasma grow below pH 3, some even near pH 0, in acid mine drainage and sulphur springs."},
+  {id:3,year:"2021",category:C[0],q:"In nature, which of the following is/are most likely to be found surviving on a surface without soil?\n1. Fern  2. Lichen  3. Moss  4. Mushroom",options:{a:"1 and 4 only",b:"2 only",c:"2 and 3",d:"1, 3 and 4"},answer:"c",explanation:"Lichens and mosses can live on a bare surface such as rock.\nFerns have true roots and vascular tissue and need at least a little soil or humus to grow.\nLichens are pioneer colonisers of bare rock; they draw water and minerals from rain and dust and slowly break the rock down.\nMosses have no true roots, only rhizoids, and follow lichens on rock surfaces, trapping dust to start soil formation.\nMushrooms are fungal fruiting bodies that feed on dead organic matter in soil, leaf litter or wood."},
+  {id:4,year:"2021",category:C[0],q:"Which of the following have species that can establish symbiotic relationship with other organisms?\n1. Cnidarians  2. Fungi  3. Protozoa",options:{a:"1 and 2 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"d",explanation:"All three groups include symbiotic species.\nReef-building corals, which are cnidarians, house photosynthetic algae called zooxanthellae that supply most of their food.\nFungi form lichens with algae and mycorrhizae with plant roots.\nFlagellate protozoa in the guts of termites digest cellulose, which the termites cannot do on their own."},
+  {id:5,year:"2017",category:C[0],q:"Due to some reasons, if there is a huge fall in the population of species of butterflies, what could be its likely consequence/consequences?\n1. Pollination of some plants could be adversely affected.\n2. There could be a drastic increase in the fungal infections of some cultivated plants.\n3. It could lead to a fall in the population of some species of wasps, spiders and birds.",options:{a:"1 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"c",explanation:"Statements 1 and 3 follow from a fall in butterfly numbers.\nButterflies are important pollinators of many flowering plants, so pollination of some species would suffer.\nButterflies do not eat or control the fungi that infect crops, so their decline gives no reason for a rise in fungal infections.\nButterflies, their eggs and caterpillars are prey for wasps, spiders and birds, so these predators could decline too."},
+  {id:6,year:"2015",category:C[0],q:"Which one of the following is the best description of the term 'ecosystem'?",options:{a:"A community of organisms interacting with one another",b:"That part of the Earth which is inhabited by living organisms",c:"A community of organisms together with the environment in which they live",d:"The flora and fauna of a geographical area"},answer:"c",explanation:"An ecosystem is a community of living organisms together with the non-living (abiotic) environment of soil, water, air and climate, linked by energy flow and nutrient cycling. Option (a) describes only a biotic community, (b) describes the biosphere, and (d) describes the biota of a region. None of these includes the physical environment."},
+  {id:7,year:"2013",category:C[0],q:"Which one of the following terms describes not only the physical space occupied by an organism, but also its functional role in the community of organisms?",options:{a:"Ecotone",b:"Ecological niche",c:"Habitat",d:"Home range"},answer:"b",explanation:"The ecological niche covers both the physical space a species occupies and its functional role: what it eats, what eats it, when it is active and how it uses resources. A habitat is only the place where an organism lives. An ecotone is a transition zone between two ecosystems, such as a mangrove between land and sea, and a home range is the area an animal moves through in its normal activities."},
+  {id:8,year:"2012",category:C[0],q:"Consider the following kinds of organisms:\n1. Bat  2. Bee  3. Bird\nWhich of the above is/are pollinating agent/agents?",options:{a:"1 and 2 only",b:"2 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"d",explanation:"All three are pollinators.\nFruit bats and nectar bats pollinate night-blooming flowers such as those of the baobab, durian and some bananas.\nBees are the most important insect pollinators of crops and wild plants.\nBirds such as sunbirds and hummingbirds pollinate red or orange tubular flowers like those of the silk cotton and coral tree."},
+  {id:9,year:"2012",category:C[0],q:"The Millennium Ecosystem Assessment describes provisioning, supporting, regulating, preserving and cultural services. Which one of the following is supporting service?",options:{a:"Production of food and water",b:"Control of climate and disease",c:"Nutrient cycling and crop pollination",d:"Maintenance of diversity"},answer:"c",explanation:"The Millennium Ecosystem Assessment (2005) groups ecosystem services into provisioning, regulating, supporting and cultural services. Supporting services are those that make all others possible: nutrient cycling, soil formation and primary production. Food and water (a) are provisioning services, and control of climate and disease (b) are regulating services.\nRemember: The MEA itself counts pollination as a regulating service; UPSC's option pairs it with nutrient cycling."},
+  {id:10,year:"2010",category:C[0],q:"Sustainable development is described as meeting the needs of the present without compromising the ability of future generations. Inherently it is intertwined with which concept?",options:{a:"Social justice and empowerment",b:"Inclusive Growth",c:"Globalization",d:"Carrying capacity"},answer:"d",explanation:"The Brundtland Report (1987) defined sustainable development as meeting present needs without compromising the ability of future generations to meet theirs. That is possible only if resource use stays within the carrying capacity of ecosystems, the largest population and level of use an environment can support without being degraded."},
+  {id:11,year:"2010",category:C[0],q:"Some species of plants are insectivorous. Why?",options:{a:"Their growth in shady and dark places does not allow them to undertake sufficient photosynthesis and thus they depend on insects for nutrition.",b:"They are adapted to grow in nitrogen deficient soils and thus depend on insects for sufficient nitrogenous nutrition.",c:"They cannot synthesize certain vitamins themselves and depend on the insects digested by them.",d:"They have remained in that particular stage of evolution as living fossils, a link between autotrophs and heterotrophs."},answer:"b",explanation:"Insectivorous plants such as the pitcher plant (Nepenthes), sundew (Drosera) and bladderwort (Utricularia) grow in bogs, marshes and acidic soils that are poor in nitrogen. They trap and digest insects to obtain nitrogen and other minerals. They are green and photosynthesise normally.\nRemember: India's pitcher plant, Nepenthes khasiana, is found only in Meghalaya."},
+  {id:12,year:"2001",category:C[0],q:"Epiphytes are plants which depend on other plants for",options:{a:"food",b:"mechanical support",c:"shade",d:"water"},answer:"b",explanation:"Epiphytes such as many orchids, ferns and mosses grow on the trunks and branches of other plants only for mechanical support and access to light. They make their own food by photosynthesis and absorb water from rain and humid air, taking nothing from the host."},
+  {id:13,year:"2000",category:C[0],q:"Within biological communities, some species are important in determining the ability of a large number of other species to persist in the community. Such species are called",options:{a:"Keystone species",b:"Allopatric species",c:"Sympatric species",d:"Threatened species"},answer:"a",explanation:"Keystone species have an effect on their community far larger than their numbers suggest, so many other species depend on them to persist. The classic example is the starfish Pisaster studied by Robert Paine.\nRemember: Figs, elephants and sea otters are often cited as keystone species."},
+
+  // Ch 02 (Q14-Q25)
+  {id:14,year:"2025",category:C[1],q:"With reference to the planet Earth, consider the following statements:\nI. Rain forests produce more oxygen than that produced by oceans.\nII. Marine phytoplankton and photosynthetic bacteria produce about 50% of world's oxygen.\nIII. Well-oxygenated surface water contains several folds higher oxygen than that in atmospheric air.",options:{a:"I and II",b:"II only",c:"I and III",d:"None of the above statements is correct"},answer:"b",explanation:"Only the second statement is correct.\nRainforests release large amounts of oxygen, but their own respiration and decay use up nearly all of it. The oceans produce more net oxygen.\nMarine phytoplankton and photosynthetic bacteria such as Prochlorococcus produce about half the world's oxygen.\nAir is about 21% oxygen, while well-oxygenated seawater holds only a few millilitres per litre. Air carries roughly thirty times more oxygen than water."},
+  {id:15,year:"2022",category:C[1],q:"Which of the following are nitrogen-fixing plants?\n1. Alfalfa  2. Amaranth  3. Chickpea  4. Clover  5. Purslane (Kulfa)  6. Spinach",options:{a:"1, 3 and 4 only",b:"1, 3, 5 and 6 only",c:"2, 4, 5 and 6 only",d:"1, 2, 4, 5 and 6"},answer:"a",explanation:"Alfalfa, chickpea and clover fix nitrogen. Alfalfa (lucerne), chickpea, and clover are legumes whose root nodules host Rhizobium bacteria. Amaranth, purslane (kulfa), and spinach do not fix nitrogen."},
+  {id:16,year:"2021",category:C[1],q:"In case of which one of the following biogeochemical cycles, the weathering of rocks is the main source of release of nutrient to enter the cycle?",options:{a:"Carbon cycle",b:"Nitrogen cycle",c:"Phosphorus cycle",d:"Sulphur cycle"},answer:"c",explanation:"The phosphorus cycle is a sedimentary cycle with no significant gaseous phase. Phosphorus is locked in phosphate rocks, and weathering releases it into soil and water, from where plants take it up."},
+  {id:17,year:"2021",category:C[1],q:"Which of the following are detritivores?\n1. Earthworms  2. Jellyfish  3. Millipedes  4. Seahorses  5. Woodlice",options:{a:"1, 2 and 4 only",b:"2, 3, 4 and 5 only",c:"1, 3 and 5 only",d:"1, 2, 3, 4 and 5"},answer:"c",explanation:"Earthworms, millipedes and woodlice are detritivores that feed on dead/decaying organic matter. Jellyfish and seahorses are predators."},
+  {id:18,year:"2014",category:C[1],q:"Which of the following adds/add carbon dioxide to the carbon cycle on the planet Earth?\n1. Volcanic action  2. Respiration  3. Photosynthesis  4. Decay of organic matter",options:{a:"1 and 3 only",b:"2 only",c:"1, 2 and 4 only",d:"1, 2, 3 and 4"},answer:"c",explanation:"Volcanic action, respiration and decay add CO2 to the atmosphere. Photosynthesis removes CO2 from the air and fixes it into sugars."},
+  {id:19,year:"2014",category:C[1],q:"Which one of the following is the correct sequence of a food chain?",options:{a:"Diatoms-Crustaceans-Herrings",b:"Crustaceans-Diatoms-Herrings",c:"Diatoms-Herrings-Crustaceans",d:"Crustaceans-Herrings-Diatoms"},answer:"a",explanation:"Diatoms (phytoplankton producers) → Crustaceans (primary consumers) → Herrings (secondary consumers)."},
+  {id:20,year:"2013",category:C[1],q:"With reference to food chains in ecosystems, consider the following statements:\n1. A food chain illustrates the order in which a chain of organisms feed upon each other.\n2. Food chains are found within the populations of a species.\n3. A food chain illustrates the numbers of each organism which are eaten by others.",options:{a:"1 only",b:"1 and 2 only",c:"1, 2 and 3",d:"None"},answer:"a",explanation:"Only 1 is correct. A food chain links different species at different trophic levels (not within a single population) and does not show numbers (that is the pyramid of numbers)."},
+  {id:21,year:"2013",category:C[1],q:"Which one of the following is the correct sequence of ecosystems in the order of decreasing productivity?",options:{a:"Oceans, lakes, grasslands, mangroves",b:"Mangroves, oceans, grasslands, lakes",c:"Mangroves, grasslands, lakes, oceans",d:"Oceans, mangroves, lakes, grasslands"},answer:"c",explanation:"Net primary productivity per unit area falls in the order: mangroves → grasslands → lakes → oceans."},
+  {id:22,year:"2013",category:C[1],q:"With reference to the food chains in ecosystems, which of the following kinds of organism is/are known as decomposer organism/organisms?\n1. Virus  2. Fungi  3. Bacteria",options:{a:"1 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"b",explanation:"Fungi and bacteria are decomposers; viruses have no metabolism of their own and cannot break down dead organic matter."},
+  {id:23,year:"2011",category:C[1],q:"Consider the following:\n1. Photosynthesis  2. Respiration  3. Decay of organic matter  4. Volcanic action\nWhich of the above add carbon dioxide to the carbon cycle on Earth?",options:{a:"1 and 4 only",b:"2 and 3 only",c:"2, 3 and 4 only",d:"1, 2, 3 and 4"},answer:"c",explanation:"Respiration, decay and volcanic action add CO2; photosynthesis removes it."},
+  {id:24,year:"2010",category:C[1],q:"A chlorinated hydrocarbon pesticide is sprayed on a food crop. Food chain: Food crop - Rat - Snake - Hawk. The highest concentration accumulates in:",options:{a:"Food crop",b:"Rat",c:"Snake",d:"Hawk"},answer:"d",explanation:"Through biomagnification of persistent fat-soluble pesticides, the top predator (Hawk) accumulates the highest concentration."},
+  {id:25,year:"1997",category:C[1],q:"Which one of the following organisms is likely to show the highest concentration of DDT once it has been introduced into the ecosystem?",options:{a:"Grasshopper",b:"Toad",c:"Snake",d:"Cattle"},answer:"c",explanation:"In the food chain grass → grasshopper → toad → snake, the snake is the top consumer and holds the highest DDT concentration via biomagnification."},
+
+  // Ch 03 (Q26-Q50)
+  {id:26,year:"2026",provisional:true,category:C[2],q:"Which of the following best explain(s) the rationale for protecting mangrove ecosystems in the context of climate resilience?\n1. Mangroves reduce tidal energy and store freshwater, making them ideal sites for paddy cultivation in saline estuarine belts.\n2. Their salt-sensitive roots filter seawater, making mangroves key to converting coastal land into freshwater aquaculture zones.\n3. By withstanding tidal surges and offering biomass resources, mangroves function both as natural bio-shields and livelihood bases for rural communities.",options:{a:"1 only",b:"1 and 2",c:"2 and 3",d:"3 only"},answer:"d",explanation:"Provisional 2026 key: Only the third statement gives a valid rationale. Mangroves grow in saline tidal mud (not freshwater storage for paddy), and their roots are salt-tolerant (not salt-sensitive). Their dense prop and stilt roots absorb storm-surge energy and supply fish, crabs, honey, fuelwood, and fodder."},
+  {id:27,year:"2024",category:C[2],q:"One of the following regions has the world's largest tropical peatland, holding about three years' worth of global fossil-fuel carbon emissions:",options:{a:"Amazon Basin",b:"Congo Basin",c:"Kikori Basin",d:"Rio de la Plata Basin"},answer:"b",explanation:"The Cuvette Centrale peatlands of the central Congo Basin (~1,67,000 sq km) store around 29 billion tonnes of carbon—roughly three years of global fossil fuel emissions."},
+  {id:28,year:"2022",category:C[2],q:"\"If rainforests and tropical forests are the lungs of the Earth, then surely wetlands function as its kidneys.\" Which function best reflects this?",options:{a:"The water cycle in wetlands involves surface runoff, subsoil percolation and evaporation.",b:"Algae form the nutrient base upon which fish, crustaceans, molluscs, birds, reptiles and mammals thrive.",c:"Wetlands play a vital role in maintaining sedimentation balance and soil stabilization.",d:"Aquatic plants absorb heavy metals and excess nutrients."},answer:"d",explanation:"Kidneys filter wastes out of blood, and wetlands filter water: aquatic plants and wetland soils trap sediment, take up excess nitrogen/phosphorus, and absorb heavy metals."},
+  {id:29,year:"2022",category:C[2],q:"\"Biorock technology\" is talked about in which one of the following situations?",options:{a:"Restoration of damaged coral reefs",b:"Development of building materials using plant residues",c:"Identification of areas for exploration/extraction of shale gas",d:"Providing salt licks for wild animals in forests/protected areas"},answer:"a",explanation:"Biorock (mineral accretion) technology passes a safe low-voltage current through a steel frame on the seabed, depositing calcium carbonate so coral fragments grow faster and resist bleaching."},
+  {id:30,year:"2021",category:C[2],q:"Consider the following kinds of organisms:\n1. Copepods  2. Cyanobacteria  3. Diatoms  4. Foraminifera\nWhich of the above are primary producers in the food chains of oceans?",options:{a:"1 and 2",b:"2 and 3",c:"3 and 4",d:"1 and 4"},answer:"b",explanation:"Cyanobacteria and diatoms are photosynthetic primary producers. Copepods are zooplankton primary consumers; foraminifera are heterotrophic protists."},
+  {id:31,year:"2021",category:C[2],q:"Which one of the following is a filter feeder?",options:{a:"Catfish",b:"Octopus",c:"Oyster",d:"Pelican"},answer:"c",explanation:"An oyster is a bivalve that draws water over its gills to strain out plankton and organic particles, filtering dozens of litres daily."},
+  {id:32,year:"2019",category:C[2],q:"Consider the following statements:\n1. Under Ramsar Convention, it is mandatory on the part of the Government of India to protect and conserve all the wetlands in the territory of India.\n2. The Wetlands (Conservation and Management) Rules, 2010 were framed by the Government of India based on the recommendations of Ramsar Convention.\n3. The Wetlands (Conservation and Management) Rules, 2010 also encompass the drainage area or catchment regions of the wetlands as determined by the authority.",options:{a:"1 and 2 only",b:"2 and 3 only",c:"3 only",d:"1, 2 and 3"},answer:"c",explanation:"Only 3 is correct. Ramsar does not make protecting ALL wetlands mandatory; the 2010 Rules were framed under the Environment (Protection) Act, 1986."},
+  {id:33,year:"2019",category:C[2],q:"What is common to the places known as Aliyar, Isapur and Kangsabati?",options:{a:"Recently discovered uranium deposits",b:"Tropical rain forests",c:"Underground cave systems",d:"Water reservoirs"},answer:"d",explanation:"All three are water reservoirs created by dams: Aliyar (TN), Isapur (Maharashtra, Penganga), and Kangsabati (West Bengal)."},
+  {id:34,year:"2018",category:C[2],q:"Which of the following has/have shrunk immensely/dried up in the recent past due to human activities?\n1. Aral Sea  2. Black Sea  3. Lake Baikal",options:{a:"1 only",b:"2 and 3",c:"2 only",d:"1 and 3"},answer:"a",explanation:"Only the Aral Sea has shrunk drastically due to Soviet cotton irrigation diverting the Amu Darya and Syr Darya from the 1960s."},
+  {id:35,year:"2018",category:C[2],q:"Consider the following statements:\n1. Most of the world's coral reefs are in tropical waters.\n2. More than one-third of the world's coral reefs are located in the territories of Australia, Indonesia and Philippines.\n3. Coral reefs host far more number of animal phyla than those hosted by tropical rainforests.",options:{a:"1 and 2 only",b:"3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"d",explanation:"All three statements are correct. Coral reefs host ~32 of 34 known animal phyla, far more phyla than tropical rainforests."},
+  {id:36,year:"2014",category:C[2],q:"If a wetland of international importance is brought under the 'Montreux Record', what does it imply?",options:{a:"Changes in ecological character have occurred, are occurring or are likely to occur in the wetland as a result of human interference",b:"The country should enact a law to prohibit any human activity within 5 km",c:"Survival depends on cultural practices and traditions of local communities",d:"It is given the status of 'World Heritage Site'"},answer:"a",explanation:"The Montreux Record flags Ramsar sites where ecological character has changed, is changing, or is likely to change due to human interference. India's sites: Keoladeo and Loktak."},
+  {id:37,year:"2014",category:C[2],q:"Consider the following pairs (Wetlands : Confluence of rivers):\n1. Harike Wetlands : Beas and Satluj\n2. Keoladeo Ghana NP : Banas and Chambal\n3. Kolleru Lake : Musi and Krishna",options:{a:"1 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"a",explanation:"Only 1 is correct. Keoladeo is at Gambhir & Banganga; Kolleru lies between Krishna and Godavari deltas."},
+  {id:38,year:"2012",category:C[2],q:"With reference to the wetlands of India:\n1. Total geographical area under wetlands is recorded more in Gujarat as compared to other States.\n2. Total geographical area of coastal wetlands is larger than that of inland wetlands.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"a",explanation:"Only 1 is correct (Gujarat has the largest wetland area). Inland wetlands (~69%) are much larger than coastal wetlands (~27%)."},
+  {id:39,year:"2012",category:C[2],q:"What would happen if phytoplankton of an ocean is completely destroyed?\n1. The ocean as a carbon sink would be adversely affected.\n2. The food chains in the ocean would be adversely affected.\n3. The density of ocean water would drastically decrease.",options:{a:"1 and 2 only",b:"2 only",c:"3 only",d:"1, 2 and 3"},answer:"a",explanation:"1 and 2 are correct. Seawater density depends on temperature, salinity, and pressure, not microscopic plankton."},
+  {id:40,year:"2011",category:C[2],q:"Marine upwelling zones increase marine productivity by bringing:",options:{a:"1 and 2 (decomposers & nutrients)",b:"2 only (nutrients to the surface)",c:"2 and 3 (nutrients & benthic organisms)",d:"3 only (benthic organisms)"},answer:"b",explanation:"Cold, deep water rich in nitrates and phosphates rises to the sunlit surface layer, fuelling phytoplankton blooms."},
+  {id:41,year:"2011",category:C[2],q:"Causative factors for harmful algal blooms in India's seawaters:\n1. Discharge of nutrients from estuaries  2. Run-off from land during monsoon  3. Upwelling in seas",options:{a:"1 and 3",b:"1 and 2 only",c:"2 and 3 only",d:"1, 2 and 3"},answer:"d",explanation:"All three supply nitrogen and phosphorus nutrients that trigger harmful algal blooms."},
+  {id:42,year:"2011",category:C[2],q:"How do mangroves function as a reliable safety hedge against coastal calamities?",options:{a:"Wide zone in which people neither live nor venture out",b:"Provide food and medicines after disasters",c:"Tall trees with dense canopies serve as shelter",d:"Mangrove trees do not get uprooted by storms and tides because of their extensive roots"},answer:"d",explanation:"Dense stilt roots, prop roots, and pneumatophores anchor mangroves firmly in mud, absorbing wave and tsunami energy."},
+  {id:43,year:"2010",category:C[2],q:"Under the Ramsar Convention, how should we maintain Ramsar Sites?",options:{a:"Keep all sites completely inaccessible to man",b:"Ecosystem approach and permit tourism/recreation only",c:"Ecosystem approach for a set period without exploitation, then allow sustainable use",d:"Conserve all the sites through ecosystem approach and allow their simultaneous sustainable use"},answer:"d",explanation:"Ramsar's core principle is 'wise use': conserving wetlands via an ecosystem approach with simultaneous sustainable use."},
+  {id:44,year:"2009",category:C[2],q:"In India, which one of the following States has the largest inland saline wetland?",options:{a:"Gujarat",b:"Haryana",c:"Madhya Pradesh",d:"Rajasthan"},answer:"d",explanation:"Sambhar Lake near Jaipur, Rajasthan, is India's largest inland saline lake (Ramsar site since 1990)."},
+  {id:45,year:"2007",category:C[2],q:"The largest coral reef in the world is found near the coast of:",options:{a:"Australia",b:"Cuba",c:"Ghana",d:"Philippines"},answer:"a",explanation:"The Great Barrier Reef off Queensland, Australia, stretches over 2,300 km and is the world's largest coral reef system."},
+  {id:46,year:"2002",category:C[2],q:"Match List I (Mangrove) with List II (State):\nA. Achra Ratnagiri  B. Coondapur  C. Pichavaram  D. Vembanad\n1. Karnataka  2. Kerala  3. Andhra Pradesh  4. Maharashtra  5. Tamil Nadu",options:{a:"A-2 B-1 C-5 D-4",b:"A-4 B-5 C-3 D-2",c:"A-2 B-5 C-3 D-4",d:"A-4 B-1 C-5 D-2"},answer:"d",explanation:"Achra-Ratnagiri: Maharashtra (4); Coondapur: Karnataka (1); Pichavaram: Tamil Nadu (5); Vembanad: Kerala (2)."},
+  {id:47,year:"1998",category:C[2],q:"Floating islands of weeds and decaying vegetation on Loktak Lake in Manipur are called:",options:{a:"Tipis",b:"Barkhans",c:"Phumdis",d:"Izba"},answer:"c",explanation:"Phumdis are floating mats of vegetation and organic matter on Loktak Lake; Keibul Lamjao NP rests on the largest phumdi."},
+  {id:48,year:"1998",category:C[2],q:"Estuaries possess distinct blooms of excessive growth of a pigmented dinoflagellate called:",options:{a:"red tides",b:"sea tides",c:"black tides",d:"sea flowers"},answer:"a",explanation:"Blooms of pigmented dinoflagellates (Karenia, Alexandrium, Noctiluca) colour coastal waters red/brown and are called red tides."},
+  {id:49,year:"1996",disputed:true,category:C[2],q:"Assertion (A): Mangroves are very specialised forest ecosystems of tropical and subtropical regions bordering certain sea coasts.\nReason (R): They stabilise the shoreline and act as bulwark against encroachments by sea.",options:{a:"Both A and R are true and R is the correct explanation of A",b:"Both A and R are true but R is not a correct explanation of A",c:"A is true but R is false",d:"A is false but R is true"},answer:"b",explanation:"Disputed key (answer b): Both are true, but shoreline protection is a service they provide; their specialised nature comes from adapting to salt, flooding, and anoxic mud."},
+  {id:50,year:"1995",disputed:true,category:C[2],q:"\"Monoculture of commercially viable trees is destroying the unique natural profile... deforesting vast tracts for palm cultivation, destruction of mangroves... Fresh water pockets are fast drying up.\" The place referred to is:",options:{a:"Sundarbans",b:"Kerala Coast",c:"Orissa Coast",d:"Andaman and Nicobar Islands"},answer:"d",explanation:"Disputed key (answer d): Fits the Andaman and Nicobar Islands, where timber extraction, oil-palm clearing, and mangrove loss affected island freshwater pockets."},
+
+  // Ch 04 (Q51-Q62)
+  {id:51,year:"2022",category:C[3],q:"The \"Miyawaki method\" is well known for the:",options:{a:"Promotion of commercial farming in arid and semi-arid areas",b:"Development of gardens using genetically modified flora",c:"Creation of mini forests in urban areas",d:"Harvesting wind energy on coastal areas and on sea surfaces"},answer:"c",explanation:"Developed by Akira Miyawaki, it plants native species densely (3–5 saplings/m²) to grow fast, self-sustaining urban mini forests in 2–3 years."},
+  {id:52,year:"2021",category:C[3],q:"Statement 1: UNCDF and Arbor Day Foundation recognized Hyderabad as 2020 Tree City of the World.\nStatement 2: Hyderabad was selected for its commitment to grow and maintain urban forests.",options:{a:"Both 1 and 2 correct, 2 explains 1",b:"Both 1 and 2 correct, 2 does not explain 1",c:"1 correct, 2 incorrect",d:"1 incorrect, 2 correct"},answer:"d",explanation:"Statement 1 is wrong because the programme is run by the Arbor Day Foundation and FAO (not UNCDF). Statement 2 is correct."},
+  {id:53,year:"2018",category:C[3],q:"Which leaf modifications occur in desert areas to inhibit water loss?\n1. Hard and waxy leaves  2. Tiny leaves  3. Thorns instead of leaves",options:{a:"2 and 3 only",b:"2 only",c:"3 only",d:"1, 2 and 3"},answer:"d",explanation:"All three are desert adaptations to minimise transpiration loss."},
+  {id:54,year:"2015",category:C[3],q:"Unique 'living root bridges' trained across streams are found in:",options:{a:"Meghalaya",b:"Himachal Pradesh",c:"Jharkhand",d:"Tamil Nadu"},answer:"a",explanation:"The Khasi and Jaintia peoples of Meghalaya train aerial roots of rubber fig (Ficus elastica) into durable living bridges."},
+  {id:55,year:"2013",category:C[3],q:"In the grasslands, trees do not replace the grasses as part of ecological succession because of:",options:{a:"insects and fungi",b:"limited sunlight and paucity of nutrients",c:"water limits and fire",d:"None of the above"},answer:"c",explanation:"Low/seasonal rainfall kills tree seedlings, while dry-season fires kill young trees but spare grasses whose growing points lie at or below ground."},
+  {id:56,year:"2013",category:C[3],q:"Which leaf modifications occur in desert areas to inhibit water loss?\n1. Hard and waxy leaves  2. Tiny leaves or no leaves  3. Thorns instead of leaves",options:{a:"1 and 2 only",b:"2 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"d",explanation:"All three are xerophytic adaptations to reduce water loss in deserts."},
+  {id:57,year:"2011",category:C[3],q:"If a tropical rain forest is removed, it does not regenerate quickly as compared to a tropical deciduous forest because:",options:{a:"the soil of rain forest is deficient in nutrients",b:"propagules of the trees in a rain forest have poor viability",c:"the rain forest species are slow-growing",d:"exotic species invade the fertile soil of rain forest"},answer:"a",explanation:"Most nutrients in rainforests are stored in living biomass, not the heavily leached soil; clearing removes that nutrient store."},
+  {id:58,year:"2008",category:C[3],q:"Which one of the following is not essentially a species of the Himalayan vegetation?",options:{a:"Juniper",b:"Mahogany",c:"Silver fir",d:"Spruce"},answer:"b",explanation:"Mahogany (Swietenia) is a tropical hardwood native to the Americas, not Himalayan vegetation."},
+  {id:59,year:"2005",category:C[3],q:"1. Forest cover in India is ~20% of geographical area; dense forest is ~40% of total forest cover.\n2. National Forestry Action Programme aims at bringing one-third of India under tree/forest cover.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"b",explanation:"Only 2 is correct (33% target). In the 2003 report, dense forest made up ~63% of forest cover, not 40%."},
+  {id:60,year:"1999",category:C[3],q:"The minimum land area recommended for forest cover to maintain proper ecological balance in India is:",options:{a:"25%",b:"33%",c:"43%",d:"53%"},answer:"b",explanation:"National Forest Policy, 1988 recommends 33% (one-third) overall and two-thirds in hill/mountain regions."},
+  {id:61,year:"1998",disputed:true,category:C[3],q:"Indonesian forest fire in 1997 was caused by:",options:{a:"greenhouse effect",b:"depletion of the ozone layer",c:"El Niño effects",d:"None of the above"},answer:"d",explanation:"Disputed key (answer d): Fires were deliberately lit to clear forest/peatland for plantations; El Niño drought worsened them."},
+  {id:62,year:"1995",category:C[3],q:"Most of the desert plants bloom during night time because:",options:{a:"their blooming is controlled by low temperature",b:"they are sensitive to the phases of moon",c:"the desert insects eat away flowers during day time",d:"the desert insects are active during night time"},answer:"d",explanation:"Desert pollinators (moths, bats, beetles) are nocturnal to avoid daytime heat and water loss."},
+
+  // Ch 05 (Q63-Q78)
+  {id:63,year:"2023",category:C[4],q:"'Invasive Species Specialist Group' (Global Invasive Species Database) belongs to:",options:{a:"The International Union for Conservation of Nature",b:"The United Nations Environment Programme",c:"The UN World Commission on Environment and Development",d:"The World Wide Fund for Nature"},answer:"a",explanation:"ISSG is an expert network under IUCN's Species Survival Commission."},
+  {id:64,year:"2023",category:C[4],q:"1. In India, Biodiversity Management Committees (BMCs) are key to realising the Nagoya Protocol.\n2. BMCs determine access and benefit sharing, including power to levy collection fees on biological resources within their jurisdiction.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"c",explanation:"Both are correct under the Biological Diversity Act, 2002 (Section 41) implementing the Nagoya Protocol."},
+  {id:65,year:"2018",category:C[4],q:"Why is a plant called Prosopis juliflora often mentioned in news?",options:{a:"Its extract is widely used in cosmetics.",b:"It tends to reduce the biodiversity in the area in which it grows.",c:"Its extract is used in the synthesis of pesticides.",d:"None of the above"},answer:"b",explanation:"Prosopis juliflora (vilayati babool) is an aggressive invasive shrub that depletes groundwater and suppresses native species."},
+  {id:66,year:"2018",category:C[4],q:"The term \"sixth mass extinction\" is often mentioned in the context of:",options:{a:"Widespread monoculture practices in agriculture",b:"Fears of a possible collision of a meteorite",c:"Large scale cultivation of GM crops",d:"Mankind's over-exploitation/misuse of natural resources, habitat fragmentation/loss, ecosystem destruction, pollution and climate change"},answer:"d",explanation:"Driven by human activities: over-exploitation, habitat loss/fragmentation, pollution, and climate change."},
+  {id:67,year:"2016",category:C[4],q:"With reference to 'TEEB' (The Economics of Ecosystems and Biodiversity):\n1. Hosted by UNEP, IMF and World Economic Forum.\n2. Global initiative focusing on economic benefits of biodiversity.\n3. Helps decision-makers recognize, demonstrate and capture the value of ecosystems.",options:{a:"1 and 2 only",b:"3 only",c:"2 and 3 only",d:"1, 2 and 3"},answer:"c",explanation:"2 and 3 are correct. TEEB is hosted by UNEP (launched by Germany & EC), not IMF or WEF."},
+  {id:68,year:"2012",category:C[4],q:"Which can be threats to biodiversity?\n1. Global warming  2. Fragmentation of habitat  3. Invasion of alien species  4. Promotion of vegetarianism",options:{a:"1, 2 and 3 only",b:"2 and 3 only",c:"1 and 4 only",d:"1, 2, 3 and 4"},answer:"a",explanation:"1, 2, and 3 threaten biodiversity. Vegetarianism reduces land/water pressure on habitats."},
+  {id:69,year:"2011",category:C[4],q:"Which three criteria recognise Western Ghats-Sri Lanka and Indo-Burma as biodiversity hotspots?\n1. Species richness  2. Vegetation density  3. Endemism  4. Ethno-botanical importance  5. Threat perception  6. Warm/humid adaptation",options:{a:"1, 2 and 6",b:"2, 4 and 6",c:"1, 3 and 5",d:"3, 4 and 6"},answer:"c",explanation:"Hotspot criteria: species richness (1), high endemism (3: ≥1,500 endemic vascular plants), and high threat (5: ≥70% habitat lost)."},
+  {id:70,year:"2011",category:C[4],q:"The Himalayan Range is very rich in species diversity. Most appropriate reason:",options:{a:"High rainfall supporting luxuriant vegetation",b:"It is a confluence of different bio-geographical zones",c:"Exotic and invasive species have not been introduced",d:"Less human interference"},answer:"b",explanation:"The Himalaya sits at the confluence of Palaearctic, Indo-Malayan, and Sino-Japanese biogeographic realms with wide altitudinal variation."},
+  {id:71,year:"2011",category:C[4],q:"Biodiversity forms the basis for human existence via:\n1. Soil formation  2. Prevention of soil erosion  3. Recycling of waste  4. Pollination of crops",options:{a:"1, 2 and 3 only",b:"2, 3 and 4 only",c:"2 and 3 only",d:"1, 2, 3 and 4"},answer:"d",explanation:"All four essential ecosystem services depend on biodiversity."},
+  {id:72,year:"2011",category:C[4],q:"Which one of the following is not a site for in-situ method of conservation of flora?",options:{a:"Biosphere Reserve",b:"Botanical Garden",c:"National Park",d:"Wildlife Sanctuary"},answer:"b",explanation:"A botanical garden is an ex-situ conservation method (outside natural habitat)."},
+  {id:73,year:"2011",category:C[4],q:"1. Biodiversity is normally greater in lower latitudes than higher latitudes.\n2. Along mountain gradients, biodiversity is normally greater in lower altitudes than higher altitudes.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"c",explanation:"Both latitudinal and altitudinal diversity gradients hold true."},
+  {id:74,year:"2010",category:C[4],q:"1. Biodiversity hotspots are located only in tropical regions.\n2. India has four hotspots: Eastern Himalayas, Western Himalayas, Western Ghats and Andaman and Nicobar Islands.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"d",explanation:"Neither is correct. Hotspots exist outside the tropics too. India's four hotspots are Himalaya, Indo-Burma, Western Ghats & Sri Lanka, and Sundaland (Nicobar Islands)."},
+  {id:75,year:"2009",category:C[4],q:"Which of the following are Biodiversity Hotspots?\n1. Eastern Himalayas  2. Eastern Mediterranean region  3. North-western Australia",options:{a:"1 only",b:"1 and 2 only",c:"2 and 3 only",d:"1, 2 and 3"},answer:"b",explanation:"1 and 2 are hotspots. Australia's hotspots are SW Australia and Forests of East Australia (not NW)."},
+  {id:76,year:"1998",category:C[4],q:"A tree species in Mauritius failed to reproduce because of the extinction of a fruit-eating bird:",options:{a:"Dove",b:"Dodo",c:"Condor",d:"Skua"},answer:"b",explanation:"Textbook co-extinction example: the dodo and the tambalacoque ('dodo tree') of Mauritius."},
+  {id:77,year:"1996",disputed:true,category:C[4],q:"Which one of the following regions of India is now regarded as an 'ecological hot spot'?",options:{a:"Western Himalayas",b:"Eastern Himalayas",c:"Western Ghats",d:"Eastern Ghats"},answer:"c",explanation:"Disputed key (answer c): Western Ghats (high endemism & habitat loss). Eastern Himalaya is also part of the Himalaya hotspot."},
+  {id:78,year:"1996",category:C[4],q:"In terms of numbers of identified species, the largest group is among:",options:{a:"Fungi",b:"Plants",c:"Insects",d:"Bacteria"},answer:"c",explanation:"Insects represent ~1 million named species (~half of all described species)."},
+
+  // Ch 06 (Q79-Q153)
+  {id:79,year:"2026",provisional:true,category:C[5],q:"About Rhynchostylis retusa (Foxtail orchid):\n1. It is an epiphytic orchid.\n2. Endemic to North-east India.\n3. State flower of Arunachal Pradesh and Assam.",options:{a:"1 only",b:"1 and 3",c:"2 and 3",d:"3 only"},answer:"b",explanation:"Provisional 2026 key: 1 and 3 are correct. It is not endemic to NE India (also in Western Ghats, Sri Lanka, Myanmar, SE Asia)."},
+  {id:80,year:"2026",provisional:true,category:C[5],q:"About Western Hoolock Gibbons:\n1. A Sanctuary in NE India hosts this Endangered ape.\n2. Specialized brachiation for swinging between trees.\n3. Strong heavy build like gorillas, yet agile climbers.",options:{a:"1 only",b:"1 and 2",c:"2 and 3",d:"3 only"},answer:"b",explanation:"Provisional 2026 key: 1 and 2 are correct (Hollongapar Gibbon Sanctuary, Assam). Gibbons are slender lesser apes (6–9 kg), not gorilla-built."},
+  {id:81,year:"2026",provisional:true,category:C[5],q:"About Amur Falcons arriving at Doyang Lake (Nagaland) each year from Mongolia:\n1. Showcases sustained local conservation efforts.\n2. Reflects tracking technologies guiding birds.\n3. Confirms permanent residency in India.",options:{a:"1 only",b:"1 and 2",c:"2 and 3",d:"3 only"},answer:"a",explanation:"Provisional 2026 key: Only 1 is correct (Pangti village conservation). Tracking tags only record routes; the birds migrate on to southern Africa."},
+  {id:82,year:"2025",category:C[5],q:"Regarding Peacock tarantula (Gooty tarantula):\nI. Omnivorous crustacean.\nII. Natural habitat in India limited to some forest areas.\nIII. Arboreal species.",options:{a:"I only",b:"I and III",c:"II only",d:"II and III"},answer:"d",explanation:"II and III are correct. It is a carnivorous arachnid (spider), not an omnivorous crustacean."},
+  {id:83,year:"2025",category:C[5],q:"Plant : Description\nI. Cassava: Woody shrub  II. Ginger: Herb with pseudostem  III. Malabar spinach: Herbaceous climber  IV. Mint: Annual shrub  V. Papaya: Woody shrub\nHow many are correctly matched?",options:{a:"Only two",b:"Only three",c:"Only four",d:"All the five"},answer:"b",explanation:"Three are correct (I, II, III). Mint is a perennial herb; papaya is a giant herb."},
+  {id:84,year:"2024",category:C[5],q:"Parasitoid species are found in how many of:\n1. Carabid beetles  2. Centipedes  3. Flies  4. Termites  5. Wasps?",options:{a:"Only two",b:"Only three",c:"Only four",d:"All five"},answer:"b",explanation:"Three: carabid beetles, flies (tachinid), and wasps (ichneumonid/braconid)."},
+  {id:85,year:"2024",category:C[5],q:"How many of the following belong to the pea family (Fabaceae)?\n1. Groundnut  2. Horse-gram  3. Soybean",options:{a:"Only one",b:"Only two",c:"All three",d:"None"},answer:"c",explanation:"All three belong to Fabaceae and fix atmospheric nitrogen via Rhizobium."},
+  {id:86,year:"2024",dropped:true,category:C[5],q:"Statement-I: The Indian Flying Fox is placed under the \"vermin\" category in the Wild Life (Protection) Act, 1972.\nStatement-II: The Indian Flying Fox feeds on the blood of other animals.",options:{a:"Both I and II correct, II explains I",b:"Both I and II correct, II does not explain I",c:"I correct, II incorrect",d:"I incorrect, II correct"},answer:"c",explanation:"Dropped by UPSC from its final key. The 2022 amendment abolished Schedule V (vermin), making Statement I disputable; Statement II is false (it is a fruit bat)."},
+  {id:87,year:"2024",category:C[5],q:"The organisms \"Cicada, Froghopper and Pond skater\" are:",options:{a:"Birds",b:"Fish",c:"Insects",d:"Reptiles"},answer:"c",explanation:"All three are insects belonging to the order Hemiptera (true bugs)."},
+  {id:88,year:"2024",category:C[5],q:"How many pairs are correctly matched (Country : Natural habitat)?\n1. Brazil : Indri  2. Indonesia : Elk  3. Madagascar : Bonobo",options:{a:"Only one",b:"Only two",c:"All three",d:"None"},answer:"d",explanation:"None. Indri: Madagascar; Elk: North America/Central-East Asia; Bonobo: DR Congo."},
+  {id:89,year:"2024",category:C[5],q:"1. Lions do not have a particular breeding season.\n2. Unlike most other big cats, cheetahs do not roar.\n3. Unlike male lions, male leopards do not proclaim territory by scent marking.",options:{a:"1 and 2 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"a",explanation:"1 and 2 are correct. Male leopards DO scent-mark their territory."},
+  {id:90,year:"2024",category:C[5],q:"How many of the following have poisonous species?\n1. Butterflies  2. Fish  3. Frogs",options:{a:"Only one",b:"Only two",c:"All three",d:"None"},answer:"c",explanation:"All three (e.g., monarch butterfly, pufferfish, poison dart frog)."},
+  {id:91,year:"2024",category:C[5],q:"How many of the following trees are actually native to India?\n1. Cashew  2. Papaya  3. Red sanders",options:{a:"Only one",b:"Only two",c:"All three",d:"None"},answer:"a",explanation:"Only red sanders (endemic to Andhra Pradesh Eastern Ghats). Cashew and papaya came from the Americas via the Portuguese."},
+  {id:92,year:"2023",category:C[5],q:"Statement-I: Marsupials are not naturally found in India.\nStatement-II: Marsupials can thrive only in montane grasslands with no predators.",options:{a:"Both I and II correct, II explains I",b:"Both I and II correct, II does not explain I",c:"I correct, II incorrect",d:"I incorrect, II correct"},answer:"c",explanation:"Statement I is correct; Statement II is false (marsupials thrive in forests, deserts, woodlands alongside predators)."},
+  {id:93,year:"2023",disputed:true,category:C[5],q:"How many of the following are generally nocturnal or most active after sunset?\n1. Lion-tailed Macaque  2. Malabar Civet  3. Sambar Deer",options:{a:"Only one",b:"Only two",c:"All three",d:"None"},answer:"a",explanation:"Disputed key (UPSC key: Only one, the Malabar Civet)."},
+  {id:94,year:"2023",category:C[5],q:"Which organisms perform a waggle dance to indicate direction and distance to food?",options:{a:"Butterflies",b:"Dragonflies",c:"Honey Bees",d:"Wasps"},answer:"c",explanation:"Honey bees perform the waggle dance (decoded by Karl von Frisch, 1973 Nobel Prize)."},
+  {id:95,year:"2023",category:C[5],q:"Some mushrooms have:\n1. medicinal  2. psychoactive  3. insecticidal  4. bioluminescent properties.\nHow many are correct?",options:{a:"Only one",b:"Only two",c:"Only three",d:"All four"},answer:"d",explanation:"All four properties occur among different mushroom species."},
+  {id:96,year:"2023",category:C[5],q:"Regarding Indian squirrels:\n1. Build nests in ground burrows.  2. Store nuts/seeds in the ground.  3. Are omnivorous.",options:{a:"Only one",b:"Only two",c:"All three",d:"None"},answer:"b",explanation:"2 and 3 are correct. Indian palm squirrels build nests in trees/roofs, not burrows."},
+  {id:97,year:"2023",category:C[5],q:"Which makes a tool with a stick to scrape insects from a hole in a tree or log?",options:{a:"Fishing cat",b:"Orangutan",c:"Otter",d:"Sloth bear"},answer:"b",explanation:"Orangutans craft stick tools to pry insects and honey from tree hollows."},
+  {id:98,year:"2022",category:C[5],q:"With reference to 'Gucchi':\n1. It is a fungus.  2. Grows in some Himalayan forest areas.  3. Commercially cultivated in NE India foothills.",options:{a:"1 only",b:"3 only",c:"1 and 2",d:"2 and 3"},answer:"c",explanation:"1 and 2 are correct (Morchella morel mushroom). It is gathered wild, not commercially cultivated."},
+  {id:99,year:"2022",category:C[5],q:"Which of the following is not a bird?",options:{a:"Golden Mahseer",b:"Indian Nightjar",c:"Spoonbill",d:"White Ibis"},answer:"a",explanation:"Golden Mahseer (Tor putitora) is a large freshwater Himalayan game fish."},
+  {id:100,year:"2022",category:C[5],q:"Certain species of which organism are well known as cultivators of fungi?",options:{a:"Ant",b:"Cockroach",c:"Crab",d:"Spider"},answer:"a",explanation:"Leafcutter (attine) ants cultivate fungus gardens inside their nests as their primary food."},
+  {id:101,year:"2021",category:C[5],q:"Which one of the following is used in preparing a natural mosquito repellent?",options:{a:"Congress grass",b:"Elephant grass",c:"Lemongrass",d:"Nut grass"},answer:"c",explanation:"Lemongrass (Cymbopogon) yields citral-rich essential oil that repels mosquitoes."},
+  {id:102,year:"2021",category:C[5],q:"To reduce capture by predators, which roll up to protect vulnerable parts?\n1. Hedgehog  2. Marmot  3. Pangolin",options:{a:"1 and 2",b:"2 only",c:"3 only",d:"1 and 3"},answer:"d",explanation:"Hedgehog and pangolin roll up into defensive balls; marmots whistle and flee to burrows."},
+  {id:103,year:"2020",category:C[5],q:"Regarding Indian elephants:\n1. Leader is a female.  2. Max gestation 22 months.  3. Calves till age 40 only.  4. Highest population in Kerala.",options:{a:"1 and 2 only",b:"2 and 4 only",c:"3 only",d:"1, 3 and 4 only"},answer:"a",explanation:"1 and 2 are correct. Females can calve into their 50s, and Karnataka has the highest elephant population."},
+  {id:104,year:"2020",category:C[5],q:"Ceylon frogmouth, Coppersmith barbet, Gray-chinned minivet and White-throated redstart are:",options:{a:"Birds",b:"Primates",c:"Reptiles",d:"Amphibians"},answer:"a",explanation:"All four are birds."},
+  {id:105,year:"2020",category:C[5],q:"Most likely places to find musk deer in natural habitat:\n1. Askot WLS  2. Gangotri NP  3. Kishanpur WLS  4. Manas NP",options:{a:"1 and 2 only",b:"2 and 3 only",c:"3 and 4 only",d:"1 and 4 only"},answer:"a",explanation:"Askot WLS and Gangotri NP (both high-altitude Uttarakhand) host Himalayan musk deer."},
+  {id:106,year:"2019",category:C[5],q:"1. Asiatic lion naturally found in India only.  2. Double-humped camel in India only.  3. One-horned rhino in India only.",options:{a:"1 only",b:"2 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"a",explanation:"Only 1 (Gir, Gujarat). Bactrian camel is mainly Mongolia/Central Asia; one-horned rhino also lives in Nepal."},
+  {id:107,year:"2019",category:C[5],q:"1. Some turtles are herbivores.  2. Some fish are herbivores.  3. Some marine mammals are herbivores.  4. Some snakes are viviparous.",options:{a:"1 and 3 only",b:"2, 3 and 4 only",c:"2 and 4 only",d:"1, 2, 3 and 4"},answer:"d",explanation:"All four statements are correct."},
+  {id:108,year:"2019",category:C[5],q:"Wildlife : Naturally found in:\n1. Blue-finned Mahseer : Cauvery River  2. Irrawaddy Dolphin : Chambal River  3. Rusty-spotted Cat : Eastern Ghats",options:{a:"1 and 2 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"c",explanation:"1 and 3 are correct. Irrawaddy dolphin lives in coastal lagoons/estuaries (Chilika, Sundarbans), not Chambal."},
+  {id:109,year:"2019",category:C[5],q:"Himalayan nettle (Girardinia diversifolia) is a sustainable source of:",options:{a:"anti-malarial drug",b:"biodiesel",c:"pulp for paper industry",d:"textile fibre"},answer:"d",explanation:"Its strong bast stem fibre is spun into eco-friendly textile fibre."},
+  {id:110,year:"2016",category:C[5],q:"Where are you most likely to find the 'Great Indian Hornbill' in its natural habitat?",options:{a:"Sand deserts of northwest India",b:"Higher Himalayas of Jammu and Kashmir",c:"Salt marshes of western Gujarat",d:"Western Ghats"},answer:"d",explanation:"Lives in tall evergreen/moist deciduous forests of the Western Ghats, NE India, and Himalayan foothills."},
+  {id:111,year:"2016",category:C[5],q:"Unique about 'Kharai camel':\n1. Can swim up to 3 km in seawater.  2. Grazes on mangroves.  3. Lives wild, cannot be domesticated.",options:{a:"1 and 2 only",b:"3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"a",explanation:"1 and 2 are correct. It is domesticated and reared by Rabari and Fakirani Jat herders of Kachchh."},
+  {id:112,year:"2016",category:C[5],q:"A new 11 m banana species with orange fruit pulp (Musa indandamanensis) was discovered in:",options:{a:"Andaman Islands",b:"Anaimalai Forests",c:"Maikala Hills",d:"Tropical rain forests of northeast"},answer:"a",explanation:"Discovered in Little Andaman by the Botanical Survey of India."},
+  {id:113,year:"2015",category:C[5],q:"Which one of the following is the national aquatic animal of India?",options:{a:"Saltwater crocodile",b:"Olive ridley turtle",c:"Gangetic dolphin",d:"Gharial"},answer:"c",explanation:"Gangetic river dolphin (Platanista gangetica), declared in 2009."},
+  {id:114,year:"2015",category:C[5],q:"With reference to 'dugong':\n1. Herbivorous marine animal.  2. Found along entire coast of India.  3. Protected under Schedule I of WPA 1972.",options:{a:"1 and 2",b:"2 only",c:"1 and 3",d:"3 only"},answer:"c",explanation:"1 and 3 are correct. Found only in Gulf of Mannar, Palk Bay, Gulf of Kachchh, and Andaman & Nicobar."},
+  {id:115,year:"2014",category:C[5],q:"Reasons for decline of Ganges River Dolphins (besides poaching):\n1. Dams & barrages  2. Increase in crocodiles  3. Fishing nets  4. Agricultural chemicals",options:{a:"1 and 2 only",b:"2 and 3 only",c:"1, 3 and 4 only",d:"1, 2, 3 and 4"},answer:"c",explanation:"1, 3, and 4 are correct. Crocodile increase is not a driver."},
+  {id:116,year:"2014",category:C[5],q:"Which birds stalk alongside cattle to catch disturbed insects?\n1. Painted Stork  2. Common Myna  3. Black-necked Crane",options:{a:"1 and 2",b:"2 only",c:"2 and 3",d:"3 only"},answer:"b",explanation:"Only the Common Myna (like the cattle egret)."},
+  {id:117,year:"2014",category:C[5],q:"With reference to Neem tree:\n1. Neem oil as pesticide.  2. Neem seeds for biofuels and hospital detergents.  3. Pharmaceutical uses.",options:{a:"1 and 2 only",b:"3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"c",explanation:"1 and 3 are correct. Not practically used for commercial biofuels and hospital detergents."},
+  {id:118,year:"2013",category:C[5],q:"Which of the following are naturally found in India?\n1. Star tortoise  2. Monitor lizard  3. Pygmy hog  4. Spider monkey",options:{a:"1, 2 and 3 only",b:"2 and 3 only",c:"1 and 4 only",d:"1, 2, 3 and 4"},answer:"a",explanation:"1, 2, and 3 occur in India; spider monkeys live only in Central/South America."},
+  {id:119,year:"2013",category:C[5],q:"In which States is lion-tailed macaque naturally found?\n1. Tamil Nadu  2. Kerala  3. Karnataka  4. Andhra Pradesh",options:{a:"1, 2 and 3 only",b:"2 only",c:"1, 3 and 4 only",d:"1, 2, 3 and 4"},answer:"a",explanation:"Endemic to Western Ghats rainforests (TN, Kerala, Karnataka)."},
+  {id:120,year:"2013",category:C[5],q:"Which of the following Indian fauna are endangered (broadly threatened)?\n1. Gharial  2. Leatherback turtle  3. Swamp deer",options:{a:"1 and 2 only",b:"3 only",c:"1, 2 and 3",d:"None"},answer:"c",explanation:"All three are treated as threatened/endangered in UPSC's key."},
+  {id:121,year:"2012",category:C[5],q:"Importance of 'sea buckthorn':\n1. Controls soil erosion/desertification  2. Rich source of biodiesel  3. Nutritional & cold high-altitude adapted  4. Great commercial timber value",options:{a:"1 only",b:"2, 3 and 4 only",c:"1 and 3 only",d:"1, 2, 3 and 4"},answer:"c",explanation:"1 and 3 are correct. It is a thorny shrub, neither a biodiesel source nor commercial timber."},
+  {id:122,year:"2012",category:C[5],q:"Which group belongs to endangered species?",options:{a:"Great Indian Bustard, Musk Deer, Red Panda and Asiatic Wild Ass",b:"Kashmir Stag, Cheetal, Blue Bull and Great Indian Bustard",c:"Snow Leopard, Swamp Deer, Rhesus Monkey and Saras",d:"Lion-tailed Macaque, Blue Bull, Hanuman Langur and Cheetal"},answer:"a",explanation:"Only (a) contained four threatened species when set (other options include Least Concern species like cheetal/nilgai/rhesus)."},
+  {id:123,year:"2012",category:C[5],q:"Difference between Oryx and Chiru:",options:{a:"Oryx is adapted to live in hot and arid areas whereas Chiru is adapted to live in steppes and semi-desert areas of cold high mountains",b:"Oryx poached for antlers, Chiru for musk",c:"Oryx in western India only, Chiru in NE India only",d:"None of the above"},answer:"a",explanation:"Oryx lives in hot arid deserts (Africa/Arabia); Chiru (Tibetan antelope) lives on cold high steppes (poached for shahtoosh wool)."},
+  {id:124,year:"2012",category:C[5],q:"Naturally found in India:\n1. Black-necked crane  2. Cheetah  3. Flying squirrel  4. Snow leopard",options:{a:"1, 2 and 3 only",b:"1, 3 and 4 only",c:"2 and 4 only",d:"1, 2, 3 and 4"},answer:"b",explanation:"1, 3, and 4. Cheetah was declared extinct in India in 1952 (reintroduced from Africa in 2022)."},
+  {id:125,year:"2012",category:C[5],q:"Vulture population crash in India is attributed to:",options:{a:"destruction of nesting sites by invasive species",b:"a drug used by cattle owners for treating their diseased cattle",c:"scarcity of food",d:"a fatal disease"},answer:"b",explanation:"Veterinary diclofenac caused kidney failure and visceral gout in vultures feeding on cattle carcasses."},
+  {id:126,year:"2011",category:C[5],q:"A sandy and saline area is the natural habitat of an Indian animal with no predators, threatened by habitat destruction:",options:{a:"Indian wild buffalo",b:"Indian wild ass",c:"Indian wild boar",d:"Indian gazelle"},answer:"b",explanation:"Indian wild ass (khur) in the Little Rann of Kachchh (Wild Ass Sanctuary), Gujarat."},
+  {id:127,year:"2011",category:C[5],q:"IUCN \"Red Data Books\" contain lists of:\n1. Endemic species in hotspots  2. Threatened plant and animal species  3. Protected sites",options:{a:"1 and 3",b:"2 only",c:"2 and 3",d:"3 only"},answer:"b",explanation:"Only 2: threatened plant and animal species categorized by extinction risk."},
+  {id:128,year:"2010",category:C[5],q:"1. Taxus tree naturally found in Himalayas.  2. Listed in Red Data Book.  3. 'Taxol' is effective against Parkinson's disease.",options:{a:"1 only",b:"1 and 2 only",c:"2 and 3 only",d:"1, 2 and 3"},answer:"b",explanation:"1 and 2 are correct. Taxol (paclitaxel) is an anti-cancer drug, not for Parkinson's."},
+  {id:129,year:"2010",category:C[5],q:"Why does King Cobra build its own nest?",options:{a:"Attracts other snakes",b:"Viviparous snake needing nest",c:"Oviparous snake that lays eggs in the nest and guards them until hatched",d:"Cold-blooded animal needing nest to hibernate"},answer:"c",explanation:"The female king cobra builds a leaf-litter mound nest and guards her eggs until shortly before hatching."},
+  {id:130,year:"2009",category:C[5],q:"In the context of Indian wildlife, the flying fox is a:",options:{a:"Bat",b:"Kite",c:"Stork",d:"Vulture"},answer:"a",explanation:"Pteropus medius is one of the world's largest fruit bats."},
+  {id:131,year:"2009",category:C[5],q:"The marine animal called dugong is a/an:",options:{a:"Amphibian",b:"Bony fish",c:"Shark",d:"Mammal"},answer:"d",explanation:"Dugong (sea cow) is a herbivorous marine mammal of the order Sirenia."},
+  {id:132,year:"2009",category:C[5],q:"The Panda belongs to the same family as that of:",options:{a:"Bear",b:"Cat",c:"Dog",d:"Rabbit"},answer:"a",explanation:"The giant panda belongs to Ursidae (the bear family)."},
+  {id:133,year:"2008",category:C[5],q:"1. Salt-water crocodile is found in Andaman and Nicobar Islands.  2. Shrew and tapir are found in the Western Ghats of Malabar.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"a",explanation:"Only 1 is correct. No tapir occurs naturally anywhere in India."},
+  {id:134,year:"2008",category:C[5],q:"In which organism does the female kill the male after copulation?",options:{a:"Dragonfly",b:"Honeybee",c:"Spider",d:"Pit viper"},answer:"c",explanation:"Sexual cannibalism occurs in several spider species (e.g., black widow)."},
+  {id:135,year:"2008",category:C[5],q:"Which snake's diet is mainly composed of other snakes?",options:{a:"Krait",b:"Russell's viper",c:"Rattlesnake",d:"King cobra"},answer:"d",explanation:"King cobra (Ophiophagus hannah = 'snake eater') preys mainly on other snakes."},
+  {id:136,year:"2008",category:C[5],q:"Which one of the following is an insectivorous plant?",options:{a:"Passion flower plant",b:"Pitcher plant",c:"Night queen",d:"Flame of the forest"},answer:"b",explanation:"Pitcher plant (Nepenthes khasiana in Meghalaya) traps insects for nitrogen."},
+  {id:137,year:"2008",category:C[5],q:"Which one lays eggs and does not produce young ones directly?",options:{a:"Echidna",b:"Kangaroo",c:"Porcupine",d:"Whale"},answer:"a",explanation:"Echidna is a monotreme (egg-laying mammal), along with the platypus."},
+  {id:138,year:"2008",category:C[5],q:"Release of which into ponds and wells controls mosquitoes?",options:{a:"Crab",b:"Dogfish",c:"Gambusia fish",d:"Snail"},answer:"c",explanation:"Gambusia affinis ('mosquito fish') eats mosquito larvae near the surface."},
+  {id:139,year:"2008",category:C[5],q:"Which one is not an ape?",options:{a:"Gibbon",b:"Gorilla",c:"Langur",d:"Orangutan"},answer:"c",explanation:"Langur is an Old World monkey (has a tail); apes are tailless."},
+  {id:140,year:"2007",category:C[5],q:"1. In India, Red Panda is found in western Himalaya only.  2. Slow Loris lives in dense forests of the North-East.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"b",explanation:"Only 2 is correct. Red panda lives in the EASTERN Himalaya (Sikkim, Arunachal, Darjeeling)."},
+  {id:141,year:"2007",category:C[5],q:"Dalbergia species is associated with:",options:{a:"Cashew-nut",b:"Coffee",c:"Tea",d:"Rosewood"},answer:"d",explanation:"Dalbergia latifolia is Indian rosewood and Dalbergia sissoo is shisham."},
+  {id:142,year:"2007",disputed:true,category:C[5],q:"Which part of the pitcher plant becomes modified into a pitcher?",options:{a:"Stem",b:"Leaf",c:"Stipule",d:"Petiole"},answer:"b",explanation:"Disputed key (answer b): Standard botany classifies the pitcher as a modified leaf (lamina)."},
+  {id:143,year:"2004",category:C[5],q:"1. Toothless mammals such as pangolins are not found in India.  2. Gibbon is the only ape found in India.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"b",explanation:"Only 2 is correct. India has both the Indian and Chinese pangolin."},
+  {id:144,year:"2003",category:C[5],q:"Which of these Indian animals are endangered?\n1. Crocodile  2. Elephant",options:{a:"Only 1",b:"Only 2",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"c",explanation:"Both crocodiles and Asian elephants were treated as endangered (Schedule I protection)."},
+  {id:145,year:"2003",category:C[5],q:"Octopus is:",options:{a:"an arthropod",b:"an echinoderm",c:"a hemichordate",d:"a mollusc"},answer:"d",explanation:"Octopus is a cephalopod mollusc."},
+  {id:146,year:"2003",category:C[5],q:"1. Spirogyra and Ulothrix are blue-green algae found in both freshwater and oceans.  2. The chameleon can look ahead with one eye and behind with the other.",options:{a:"Only 1",b:"Only 2",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"b",explanation:"Only 2 is correct. Spirogyra and Ulothrix are freshwater green algae."},
+  {id:147,year:"2002",category:C[5],q:"Ticks and mites are actually:",options:{a:"Arachnids",b:"Crustaceans",c:"Insects",d:"Myriapods"},answer:"a",explanation:"Eight-legged arachnids (subclass Acari) related to spiders and scorpions."},
+  {id:148,year:"2002",category:C[5],q:"Which one of the following animals is monogamous?",options:{a:"Wolf",b:"Walrus",c:"Seal",d:"Deer"},answer:"a",explanation:"Grey wolves form packs around a breeding pair that generally stays together for life."},
+  {id:149,year:"2002",category:C[5],q:"Which state coast is famous as a nesting place for giant Olive Ridley turtles?",options:{a:"Goa",b:"Gujarat",c:"Orissa",d:"Tamil Nadu"},answer:"c",explanation:"Odisha (Gahirmatha, Rushikulya, Devi river mouths) hosts mass nesting (arribada)."},
+  {id:150,year:"2001",category:C[5],q:"A class of animals known as Marsupials is a characteristic feature of:",options:{a:"Africa",b:"Australia",c:"South America",d:"South-east Asia"},answer:"b",explanation:"Pouched mammals like kangaroos, koalas, and wombats characterize Australia."},
+  {id:151,year:"1999",category:C[5],q:"\"India has the largest population of the Asian X (~20,000–25,000)... Dehradun/Nainital to Western Ghats... Bihar/Orissa... North Bengal/Assam.\" Animal X is:",options:{a:"Lion",b:"Elephant",c:"Tiger",d:"One horned rhinoceros"},answer:"b",explanation:"Asian elephant (India holds ~60% of the world's wild Asian elephants)."},
+  {id:152,year:"1995",category:C[5],q:"The Nobel Prize for deciphering the language of bees was awarded to:",options:{a:"H. G. Khurana",b:"K. V. Frisch",c:"Julian Huxley",d:"Dorothy Hodgkins"},answer:"b",explanation:"Karl von Frisch shared the 1973 Nobel Prize for decoding the honeybee waggle dance."},
+  {id:153,year:"1995",category:C[5],q:"The only snake that builds a nest is:",options:{a:"Chain viper",b:"King Cobra",c:"Krait",d:"Saw scaled viper"},answer:"b",explanation:"The female king cobra builds a leaf-litter mound nest for her eggs."},
+
+  // Ch 07 (Q154-Q186)
+  {id:154,year:"2026",provisional:true,category:C[6],q:"With reference to Madhav National Park:\n1. Declared a Tiger Reserve in 2025.\n2. Sakhya Sagar (Ramsar Site) is inside it.\n3. Shared between MP and Rajasthan.",options:{a:"1 only",b:"1 and 2",c:"2 and 3",d:"3 only"},answer:"b",explanation:"Provisional 2026 key: 1 and 2 are correct (58th tiger reserve, March 2025; Sakhya Sagar Ramsar 2022). It lies wholly in Madhya Pradesh (Shivpuri)."},
+  {id:155,year:"2023",disputed:true,category:C[6],q:"Once the Central Government notifies a 'Community Reserve':\n1. Chief Wildlife Warden becomes governing authority.\n2. Hunting is not allowed.\n3. People can collect NTFP.\n4. People are allowed traditional agricultural practices.",options:{a:"Only one",b:"Only two",c:"Only three",d:"All four"},answer:"b",explanation:"Disputed key (UPSC key: Only two). Run by a Community Reserve Management Committee (not Chief Wildlife Warden), hunting banned, NTFP allowed, traditional agriculture restricted."},
+  {id:156,year:"2022",category:C[6],q:"Wetland/Lake : Location\n1. Hokera : Punjab  2. Renuka : HP  3. Rudrasagar : Tripura  4. Sasthamkotta : TN\nHow many pairs are correctly matched?",options:{a:"Only one pair",b:"Only two pairs",c:"Only three pairs",d:"All four pairs"},answer:"b",explanation:"Only two (Renuka–HP, Rudrasagar–Tripura). Hokera is in J&K; Sasthamkotta is in Kerala."},
+  {id:157,year:"2020",category:C[6],q:"Which Protected Areas are located in Cauvery basin?\n1. Nagarhole NP  2. Papikonda NP  3. Sathyamangalam TR  4. Wayanad WLS",options:{a:"1 and 2 only",b:"3 and 4 only",c:"1, 3 and 4 only",d:"1, 2, 3 and 4"},answer:"c",explanation:"1, 3, and 4 are in the Cauvery basin. Papikonda NP is in the Godavari gorge (AP)."},
+  {id:158,year:"2020",category:C[6],q:"Which protected area conserves hard-ground swamp deer (Barasingha)?",options:{a:"Kanha National Park",b:"Manas National Park",c:"Mudumalai Wildlife Sanctuary",d:"Tal Chhapar Wildlife Sanctuary"},answer:"a",explanation:"Kanha National Park (MP) conserved the hard-ground barasingha (Rucervus duvaucelii branderi)."},
+  {id:159,year:"2020",category:C[6],q:"With reference to Desert National Park:\n1. Spread over two districts.  2. No human habitation inside.  3. Natural habitat of Great Indian Bustard.",options:{a:"1 and 2 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"c",explanation:"1 and 3 are correct (Jaisalmer & Barmer; GIB stronghold). Many villages/dhanis exist inside it."},
+  {id:160,year:"2020",category:C[6],q:"Largest area under 'Critical Tiger Habitat' among:",options:{a:"Corbett",b:"Ranthambore",c:"Nagarjunsagar-Srisailam",d:"Sunderbans"},answer:"c",explanation:"Nagarjunsagar-Srisailam Tiger Reserve (AP/Telangana) has the largest core (~2,596 sq km)."},
+  {id:161,year:"2019",category:C[6],q:"Which National Park lies completely in the temperate alpine zone?",options:{a:"Manas National Park",b:"Namdapha National Park",c:"Neora Valley National Park",d:"Valley of Flowers National Park"},answer:"d",explanation:"Valley of Flowers NP (Uttarakhand) lies between ~3,200 m and 6,700 m."},
+  {id:162,year:"2019",category:C[6],q:"Which of the following are in Agasthyamala Biosphere Reserve?",options:{a:"Neyyar, Peppara and Shendurney Wildlife Sanctuaries; and Kalakad Mundanthurai Tiger Reserve",b:"Mudumalai, Sathyamangalam and Wayanad WLS; Silent Valley NP",c:"Kaundinya, Gundla Brahmeswaram and Papikonda WLS; Mukurthi NP",d:"Kawal and Sri Venkateswara WLS; Nagarjunasagar-Srisailam TR"},answer:"a",explanation:"Agasthyamala BR (Kerala/TN) comprises Neyyar, Peppara, Shendurney WLS, and Kalakad Mundanthurai TR."},
+  {id:163,year:"2018",category:C[6],q:"In which State is Pakhui Wildlife Sanctuary located?",options:{a:"Arunachal Pradesh",b:"Manipur",c:"Meghalaya",d:"Nagaland"},answer:"a",explanation:"Pakhui (Pakke) WLS & Tiger Reserve is in East Kameng district, Arunachal Pradesh."},
+  {id:164,year:"2017",category:C[6],q:"Which serves as a good ecological link between Eastern Ghats and Western Ghats?",options:{a:"Sathyamangalam Tiger Reserve",b:"Nallamala Forest",c:"Nagarhole National Park",d:"Seshachalam Biosphere Reserve"},answer:"a",explanation:"Sathyamangalam TR (Erode, TN) bridges the Nilgiri BR and BRT Tiger Reserve."},
+  {id:165,year:"2017",category:C[6],q:"Best place to see gharials in their natural habitat:",options:{a:"Bhitarkanika Mangroves",b:"Chambal River",c:"Pulicat Lake",d:"Deepor Beel"},answer:"b",explanation:"National Chambal Sanctuary (MP, RJ, UP) holds the largest wild breeding population of gharials."},
+  {id:166,year:"2017",category:C[6],q:"The term 'M-STRIPES' is used in the context of:",options:{a:"Captive breeding of Wild Fauna",b:"Maintenance of Tiger Reserves",c:"Indigenous Satellite Navigation System",d:"Security of National Highways"},answer:"b",explanation:"M-STRIPES (2010, NTCA) is GPS-enabled patrolling/monitoring software for Tiger Reserves."},
+  {id:167,year:"2017",category:C[6],q:"Site proposed for translocating Asiatic lions from Gujarat:",options:{a:"Corbett National Park",b:"Kuno Palpur Wildlife Sanctuary",c:"Mudumalai Wildlife Sanctuary",d:"Sariska National Park"},answer:"b",explanation:"Kuno-Palpur (MP), ordered by the Supreme Court in 2013 (later received cheetahs in 2022)."},
+  {id:168,year:"2015",category:C[6],q:"Unique National Park that is a swamp with floating vegetation:",options:{a:"Bhitarkanika NP",b:"Keibul Lamjao NP",c:"Keoladeo Ghana NP",d:"Sultanpur NP"},answer:"b",explanation:"Keibul Lamjao NP (Loktak Lake, Manipur) is the world's only floating national park (home of sangai)."},
+  {id:169,year:"2014",category:C[6],q:"Most important strategy for conservation of biodiversity together with traditional human life:",options:{a:"biosphere reserves",b:"botanical gardens",c:"national parks",d:"wildlife sanctuaries"},answer:"a",explanation:"Biosphere reserves integrate core protection with sustainable traditional living in buffer/transition zones."},
+  {id:170,year:"2014",category:C[6],q:"1. Eco-Sensitive Zones are declared under Wildlife (Protection) Act, 1972.\n2. Purpose is to prohibit all human activities except agriculture.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"d",explanation:"Neither. ESZs are notified under the Environment (Protection) Act, 1986, and regulate (not totally ban) activities."},
+  {id:171,year:"2012",category:C[6],q:"Which are declared Tiger Reserves?\n1. Bandipur  2. Bhitarkanika  3. Manas  4. Sunderbans",options:{a:"1 and 2 only",b:"1, 3 and 4 only",c:"2, 3 and 4 only",d:"1, 2, 3 and 4"},answer:"b",explanation:"Bandipur, Manas, and Sunderbans are Tiger Reserves; Bhitarkanika is a mangrove NP (saltwater crocodiles)."},
+  {id:172,year:"2012",category:C[6],q:"In which category of protected areas are local people not allowed to collect and use biomass?",options:{a:"Biosphere Reserves",b:"National Parks",c:"Ramsar Wetlands",d:"Wildlife Sanctuaries"},answer:"b",explanation:"Under Section 35 of WPA 1972, all private rights and grazing/biomass collection are barred in National Parks."},
+  {id:173,year:"2010",category:C[6],q:"1. Boundaries of a National Park are defined by legislation.\n2. A Biosphere Reserve conserves a few specific species.\n3. Limited biotic interference is permitted in a Wildlife Sanctuary.",options:{a:"1 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"c",explanation:"1 and 3 are correct. Biosphere reserves conserve whole ecosystems, not just a few species."},
+  {id:174,year:"2010",category:C[6],q:"1. Bhitarkanika, Orissa : Salt Water Crocodile  2. Desert NP, Rajasthan : Great Indian Bustard  3. Eravikulam, Kerala : Hoolak Gibbon",options:{a:"1 only",b:"1 and 2 only",c:"2 only",d:"1, 2 and 3"},answer:"b",explanation:"1 and 2 are correct. Eravikulam is known for Nilgiri tahr (hoolock gibbon lives in NE India)."},
+  {id:175,year:"2008",category:C[6],q:"Which of these Biosphere Reserves was NOT on UNESCO's World Network (as of 2008)?",options:{a:"Gulf of Mannar",b:"Kanchenjunga",c:"Nanda Devi",d:"Sunderbans"},answer:"b",explanation:"Kanchenjunga joined UNESCO's World Network in 2018 (the other three joined in 2001–2004)."},
+  {id:176,year:"2008",category:C[6],q:"Which has the maximum number of National Parks?",options:{a:"Andaman and Nicobar Islands",b:"Arunachal Pradesh",c:"Assam",d:"Meghalaya"},answer:"a",explanation:"Andaman & Nicobar Islands have 9 National Parks."},
+  {id:177,year:"2007",category:C[6],q:"Which is located in the Bastar region?",options:{a:"Bandhavgarh NP",b:"Dandeli Sanctuary",c:"Rajaji NP",d:"Indravati NP"},answer:"d",explanation:"Indravati NP & Tiger Reserve is in Bijapur district, Bastar region, Chhattisgarh."},
+  {id:178,year:"2007",disputed:true,category:C[6],q:"Which is also known as Top Slip?",options:{a:"Simlipal NP",b:"Periyar WLS",c:"Manjira WLS",d:"Indira Gandhi WLS and NP"},answer:"d",explanation:"Top Slip is the main entry point of Indira Gandhi WLS & NP (Anamalai Tiger Reserve, TN)."},
+  {id:179,year:"2006",category:C[6],q:"Match NP/WLS with nearby town:\nA. Chandra Prabha  B. Karera  C. Jaisamand  D. Nahargarh\n1. Jaipur  2. Jhansi  3. Agra  4. Varanasi  5. Udaipur",options:{a:"A-4, B-1, C-5, D-2",b:"A-5, B-2, C-3, D-1",c:"A-4, B-2, C-5, D-1",d:"A-5, B-1, C-3, D-2"},answer:"c",explanation:"Chandra Prabha: Varanasi (4); Karera: Jhansi (2); Jaisamand: Udaipur (5); Nahargarh: Jaipur (1)."},
+  {id:180,year:"2006",category:C[6],q:"Where is Bundala Biosphere Reserve located?",options:{a:"Russia",b:"India",c:"Sri Lanka",d:"Bangladesh"},answer:"c",explanation:"Bundala is a coastal wetland biosphere reserve and Ramsar site in southern Sri Lanka."},
+  {id:181,year:"2005",disputed:true,category:C[6],q:"Match NP/WLS with State:\nA. Bondla  B. Kangerghat  C. Orang  D. Ushakothi\n1. Orissa  2. Assam  3. Chhattisgarh  4. Goa  5. Tripura",options:{a:"A-2, B-4, C-5, D-1",b:"A-4, B-3, C-2, D-1",c:"A-2, B-3, C-5, D-4",d:"A-4, B-1, C-2, D-3"},answer:"b",explanation:"Bondla: Goa (4); Kangerghat: Chhattisgarh (3); Orang: Assam (2); Ushakothi: Orissa (1)."},
+  {id:182,year:"2005",category:C[6],q:"Which one of the following is not a Biosphere Reserve?",options:{a:"Agasthyamalai",b:"Nallamalai",c:"Nilgiri",d:"Panchmarhi"},answer:"b",explanation:"Nallamalai is a hill range (mostly in Nagarjunasagar-Srisailam TR), not a biosphere reserve."},
+  {id:183,year:"2004",category:C[6],q:"Match NP/Sanctuary with State:\nA. Kanger Ghati  B. Nagerhole  C. Kugti  D. Sultanpur\n1. Chhattisgarh  2. Haryana  3. HP  4. Karnataka",options:{a:"A-3, B-2, C-1, D-4",b:"A-1, B-4, C-3, D-2",c:"A-3, B-4, C-1, D-2",d:"A-1, B-2, C-3, D-4"},answer:"b",explanation:"Kanger Ghati: Chhattisgarh (1); Nagerhole: Karnataka (4); Kugti: HP (3); Sultanpur: Haryana (2)."},
+  {id:184,year:"2004",category:C[6],q:"Match Biosphere Reserve with State:\nA. Simlipal  B. Dehong Deband  C. Nokrek  D. Kanchenjunga\n1. Sikkim  2. Uttaranchal  3. Arunachal Pradesh  4. Orissa  5. Meghalaya",options:{a:"A-1, B-3, C-5, D-4",b:"A-4, B-5, C-2, D-1",c:"A-1, B-5, C-2, D-4",d:"A-4, B-3, C-5, D-1"},answer:"d",explanation:"Simlipal: Orissa (4); Dehang-Debang: Arunachal (3); Nokrek: Meghalaya (5); Kanchenjunga: Sikkim (1)."},
+  {id:185,year:"1999",category:C[6],q:"First marine sanctuary in India (coral reefs, dolphins, tortoises) was established in:",options:{a:"Sundarbans",b:"Chilka Lake",c:"Gulf of Kachchh",d:"Lakshadweep"},answer:"c",explanation:"Gulf of Kachchh (Gujarat) got India's first marine sanctuary (1980) and Marine NP (1982)."},
+  {id:186,year:"1995",category:C[6],q:"Which does not belong to biosphere reserves set up so far?",options:{a:"Great Nicobar",b:"Sunderbans",c:"Nanda Devi",d:"Gulf of Kachchh"},answer:"d",explanation:"Gulf of Kachchh was a Marine NP/sanctuary, not a biosphere reserve."},
+
+  // Ch 08 (Q187-Q207)
+  {id:187,year:"2025",category:C[7],q:"Artificial way of causing rainfall to reduce air pollution makes use of:",options:{a:"silver iodide and potassium iodide",b:"silver nitrate and potassium iodide",c:"silver iodide and potassium nitrate",d:"silver nitrate and potassium chloride"},answer:"a",explanation:"Cloud seeding uses silver iodide and potassium iodide (plus common salt or dry ice) as condensation/freezing nuclei."},
+  {id:188,year:"2024",category:C[7],q:"According to EPA, which is the largest source of sulphur dioxide emissions?",options:{a:"Locomotives using fossil fuels",b:"Ships using fossil fuels",c:"Extraction of metals from ores",d:"Power plants using fossil fuels"},answer:"d",explanation:"Burning of fossil fuels by power plants and industrial facilities is the largest SO2 source."},
+  {id:189,year:"2023",disputed:true,category:C[7],q:"Regarding mercury pollution:\n1. Gold mining is a source.  2. Coal-based thermal power plants cause it.  3. No known safe level of exposure.",options:{a:"Only one",b:"Only two",c:"All three",d:"None"},answer:"b",explanation:"Disputed key (UPSC key: Only two — 1 and 2). Artisanal gold mining and coal plants are the top two human sources."},
+  {id:190,year:"2022",category:C[7],q:"WHO Air Quality Guidelines:\n1. PM2.5 24-hr mean ≤15 µg/m³ & annual ≤5 µg/m³.  2. Highest ozone in inclement weather.  3. PM10 penetrates lung barrier into blood.  4. Excess ozone triggers asthma.",options:{a:"1, 3 and 4",b:"1 and 4 only",c:"2, 3 and 4",d:"1 and 2 only"},answer:"b",explanation:"1 and 4 are correct. Ground-level ozone peaks in hot sunny weather; PM2.5 (not PM10) enters the bloodstream."},
+  {id:191,year:"2022",category:C[7],q:"Excess of which cause(s) acid rain?\n1. Carbon monoxide  2. Nitrogen oxide  3. Ozone  4. Sulphur dioxide",options:{a:"1, 2 and 3",b:"2 and 4 only",c:"4 only",d:"1, 3 and 4"},answer:"b",explanation:"Nitrogen oxides (nitric acid) and sulphur dioxide (sulphuric acid) cause acid rain."},
+  {id:192,year:"2021",category:C[7],q:"Why concern about copper smelting plants?\n1. Lethal CO release.  2. Copper slag leaches heavy metals.  3. Release SO2 pollutant.",options:{a:"1 and 2 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"b",explanation:"2 and 3 are correct (heavy metal leaching from slag and SO2 from sulphide ores)."},
+  {id:193,year:"2021",category:C[7],q:"Regarding furnace oil:\n1. Product of oil refineries.  2. Used by some industries to generate power.  3. Causes sulphur emissions.",options:{a:"1 and 2 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"d",explanation:"All three statements are correct."},
+  {id:194,year:"2021",category:C[7],q:"Magnetite particles are generated as pollutants from:\n1. Brakes of motor vehicles  2. Engines  3. Microwave stoves  4. Power plants  5. Telephone lines",options:{a:"1, 2, 3 and 5 only",b:"1, 2 and 4 only",c:"3, 4 and 5 only",d:"1, 2, 3, 4 and 5"},answer:"b",explanation:"Vehicle brakes, engines, and coal power plants generate magnetite nanoparticles."},
+  {id:195,year:"2020",disputed:true,category:C[7],q:"Reasons/factors for exposure to benzene pollution:\n1. Automobile exhaust  2. Tobacco smoke  3. Wood burning  4. Varnished wooden furniture  5. Polyurethane products",options:{a:"1, 2 and 3 only",b:"2 and 4 only",c:"1, 3 and 4 only",d:"1, 2, 3, 4 and 5"},answer:"a",explanation:"Disputed key (UPSC key: 1, 2 and 3 only)."},
+  {id:196,year:"2020",category:C[7],q:"1. Coal ash contains arsenic, lead and mercury.  2. Coal-fired plants release SO2 and NOx.  3. High ash content in Indian coal.",options:{a:"1 only",b:"2 and 3 only",c:"3 only",d:"1, 2 and 3"},answer:"d",explanation:"All three are correct (Indian coal typically has 30–45% ash)."},
+  {id:197,year:"2019",category:C[7],q:"Released due to burning of crop/biomass residue:\n1. CO  2. Methane  3. Ozone  4. SO2",options:{a:"1 and 2 only",b:"2, 3 and 4 only",c:"1 and 4 only",d:"1, 2, 3 and 4"},answer:"d",explanation:"All four are released directly or formed photochemically (ozone) from crop-residue burning."},
+  {id:198,year:"2016",category:C[7],q:"Which gases are normally considered in calculating Air Quality Index (AQI) in India?\n1. CO2  2. CO  3. NO2  4. SO2  5. Methane",options:{a:"1, 2 and 3 only",b:"2, 3 and 4 only",c:"1, 4 and 5 only",d:"1, 2, 3, 4 and 5"},answer:"b",explanation:"CO, NO2, and SO2 are included (India's AQI tracks 8 pollutants: PM10, PM2.5, NO2, SO2, CO, O3, NH3, Pb—not CO2 or CH4)."},
+  {id:199,year:"2014",category:C[7],q:"Pollutants released by steel industry in India:\n1. Oxides of sulphur  2. Oxides of nitrogen  3. CO  4. CO2",options:{a:"1, 3 and 4 only",b:"2 and 3 only",c:"1 and 4 only",d:"1, 2, 3 and 4"},answer:"d",explanation:"All four are released during coking, sintering, and blast-furnace reduction."},
+  {id:200,year:"2013",category:C[7],q:"Acid rain is caused by pollution of environment by:",options:{a:"carbon dioxide and nitrogen",b:"carbon monoxide and carbon dioxide",c:"ozone and carbon dioxide",d:"nitrous oxide and sulphur dioxide"},answer:"d",explanation:"SO2 and nitrogen oxides form sulphuric and nitric acids."},
+  {id:201,year:"2013",category:C[7],q:"Photochemical smog is a resultant of the reaction among:",options:{a:"NO2, O3 and peroxyacetyl nitrate in the presence of sunlight",b:"CO, O2 and peroxyacetyl nitrate in sunlight",c:"CO, CO2 and NO2 at low temperature",d:"high NO2, O3 and CO in the evening"},answer:"a",explanation:"NO2, O3, and PAN formed under strong sunlight and warm conditions."},
+  {id:202,year:"2012",disputed:true,category:C[7],q:"Remaining sources of lead poisoning after banning leaded petrol:\n1. Smelting units  2. Pens and pencils  3. Paints  4. Hair oils and cosmetics",options:{a:"1, 2 and 3 only",b:"1 and 3 only",c:"2 and 4 only",d:"1, 2, 3 and 4"},answer:"b",explanation:"Disputed key (UPSC key: 1 and 3 only — smelting units and lead-based paints)."},
+  {id:203,year:"2011",category:C[7],q:"Emissions from coal combustion at thermal power plants:\n1. CO2  2. Oxides of Nitrogen  3. Oxides of Sulphur",options:{a:"1 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"d",explanation:"All three are emitted when coal burns."},
+  {id:204,year:"2010",category:C[7],q:"Which cause acid rain?\n1. Oxides of Hydrogen  2. Oxides of Nitrogen  3. Oxides of Sulphur",options:{a:"1 and 2 only",b:"3 only",c:"2 and 3 only",d:"1, 2 and 3"},answer:"c",explanation:"Oxides of nitrogen and sulphur (oxides of hydrogen = water)."},
+  {id:205,year:"2003",category:C[7],q:"A: Coal-based thermal power stations contribute to acid rain.\nR: Oxides of carbon are emitted when coal burns.",options:{a:"Both A and R true, R explains A",b:"Both A and R true, R does not explain A",c:"A true, R false",d:"A false, R true"},answer:"b",explanation:"Both are true, but acid rain is caused by SO2 and NOx, not carbon oxides."},
+  {id:206,year:"2003",category:C[7],q:"Which is produced during the formation of photochemical smog?",options:{a:"Hydrocarbons",b:"Nitrogen Oxides",c:"Ozone",d:"Methane"},answer:"c",explanation:"Ozone (secondary oxidant) is produced; hydrocarbons and NOx are precursors."},
+  {id:207,year:"2000",category:C[7],q:"A noise level of 100 decibels corresponds to:",options:{a:"just audible sound",b:"ordinary conversation",c:"sound from a noisy street",d:"noise from a machine shop"},answer:"d",explanation:"Machine shop/factory floor ≈ 100 dB (conversation ≈ 60 dB, noisy street ≈ 70–85 dB)."},
+
+  // Ch 09 (Q208-Q235)
+  {id:208,year:"2025",category:C[8],q:"I: Activated carbon removes pollutants from effluent streams.\nII: Large surface area and strong adsorption of heavy metals.\nIII: Easily synthesized from carbon-rich wastes.",options:{a:"Both II and III correct and both explain I",b:"Both II and III correct, only one explains I",c:"Only one of II/III correct and explains I",d:"Neither II nor III correct"},answer:"a",explanation:"All three are correct and both II and III explain why activated carbon is an attractive remediation tool."},
+  {id:209,year:"2024",category:C[8],q:"Regarding PFAS ('forever chemicals'):\n1. Widespread in drinking water, food & packaging.  2. Not easily degraded.  3. Bioaccumulate in animal bodies.",options:{a:"1 and 2 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"d",explanation:"All three are correct; strong C–F bonds prevent breakdown."},
+  {id:210,year:"2024",category:C[8],q:"I: Many chewing gums are a source of environmental pollution.\nII: Many chewing gums contain plastic as gum base.",options:{a:"Both I and II correct, II explains I",b:"Both I and II correct, II does not explain I",c:"I correct, II incorrect",d:"I incorrect, II correct"},answer:"a",explanation:"Synthetic non-biodegradable polymers (polyvinyl acetate, polyisobutylene) persist as litter."},
+  {id:211,year:"2023",category:C[8],q:"I: Per UN World Water Development Report 2022, India extracts >25% of global groundwater.\nII: Needs this to satisfy drinking water & sanitation for ~18% of world's population.",options:{a:"Both I and II correct, II explains I",b:"Both I and II correct, II does not explain I",c:"I correct, II incorrect",d:"I incorrect, II correct"},answer:"c",explanation:"I is correct, II is false (~90% of India's groundwater goes to irrigation, not drinking/sanitation)."},
+  {id:212,year:"2022",disputed:true,category:C[8],q:"1. India Sanitation Coalition is funded by GoI and WHO.\n2. NIUA is an apex body of MoHUA providing innovative urban solutions.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"d",explanation:"Disputed key (UPSC key: Neither 1 nor 2)."},
+  {id:213,year:"2021",category:C[8],q:"With reference to 'WaterCredit':\n1. Puts microfinance tools to work in water/sanitation.  2. Launched under WHO and World Bank.  3. Aims to avoid dependence on subsidies.",options:{a:"1 and 2 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"c",explanation:"1 and 3 are correct. Launched by Water.org (non-profit), not WHO/World Bank."},
+  {id:214,year:"2021",category:C[8],q:"'R2 Code of Practices' promotes environmentally responsible practices in:",options:{a:"electronics recycling industry",b:"Ramsar wetlands management",c:"sustainable farming in degraded lands",d:"Environmental Impact Assessment"},answer:"a",explanation:"R2 (Responsible Recycling) is a global standard for e-waste recyclers."},
+  {id:215,year:"2020",category:C[8],q:"Steel slag can be used for:\n1. Construction of base road  2. Improvement of agricultural soil  3. Production of cement",options:{a:"1 and 2 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"d",explanation:"All three are valid applications of steel slag."},
+  {id:216,year:"2020",category:C[8],q:"Preferred in rural road construction for environmental sustainability:\n1. Copper slag  2. Cold mix asphalt  3. Geotextiles  4. Hot mix asphalt  5. Portland cement",options:{a:"1, 2 and 3 only",b:"2, 3 and 4 only",c:"4 and 5 only",d:"1 and 5 only"},answer:"a",explanation:"1, 2, and 3 reduce energy/carbon footprint. Hot mix asphalt and Portland cement are energy/CO2-intensive."},
+  {id:217,year:"2020",category:C[8],q:"1. 36% of India's districts are overexploited/critical by CGWA.\n2. CGWA formed under Environment (Protection) Act.\n3. India has largest area under groundwater irrigation in world.",options:{a:"1 only",b:"2 and 3 only",c:"2 only",d:"1 and 3 only"},answer:"b",explanation:"2 and 3 are correct. Assessment is by blocks/talukas/mandals (not districts)."},
+  {id:218,year:"2019",category:C[8],q:"'Pyrolysis and plasma gasification' are mentioned in the context of:",options:{a:"Extraction of rare earth elements",b:"Natural gas extraction",c:"Hydrogen fuel vehicles",d:"Waste-to-energy technologies"},answer:"d",explanation:"Both are thermal waste-to-energy processes converting waste to oil/syngas/char/slag."},
+  {id:219,year:"2019",category:C[8],q:"Why great concern about 'microbeads' released into the environment?",options:{a:"They are considered harmful to marine ecosystems.",b:"Cause skin cancer in children.",c:"Absorbed by crop plants.",d:"Used as food adulterants."},answer:"a",explanation:"Tiny plastics (<1 mm) pass sewage filters and are ingested by marine organisms, carrying toxins up food chains."},
+  {id:220,year:"2019",category:C[8],q:"Carbofuran, methyl parathion, phorate and triazophos are used as:",options:{a:"pesticides in agriculture",b:"preservatives in processed foods",c:"fruit-ripening agents",d:"moisturising agents in cosmetics"},answer:"a",explanation:"Highly hazardous carbamate/organophosphate agricultural insecticides."},
+  {id:221,year:"2019",category:C[8],q:"As per Solid Waste Management Rules, 2016, which is correct?",options:{a:"Segregate into five categories.",b:"Applicable to ULBs, towns and industrial townships only.",c:"Exact and elaborate criteria for identification of sites for landfills and waste processing facilities.",d:"Waste in one district cannot be moved to another district."},answer:"c",explanation:"Rules specify detailed landfill siting criteria and require 3-stream segregation (wet, dry, domestic hazardous)."},
+  {id:222,year:"2019",category:C[8],q:"'Extended producer responsibility' was introduced in India in:",options:{a:"Bio-medical Waste Rules, 1998",b:"Recycled Plastic Rules, 1999",c:"E-Waste (Management and Handling) Rules, 2011",d:"Food Safety Regulations, 2011"},answer:"c",explanation:"EPR entered Indian law as a core feature of the E-Waste Rules, 2011."},
+  {id:223,year:"2018",category:C[8],q:"Possible consequences of heavy sand mining in riverbeds:\n1. Decreased salinity  2. Pollution of groundwater  3. Lowering of water-table",options:{a:"1 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"b",explanation:"2 and 3 are correct. Near coasts, sand mining can INCREASE salinity via saltwater intrusion."},
+  {id:224,year:"2017",category:C[8],q:"Advantages of bioremediation:\n1. Enhances natural biodegradation.  2. Readily/completely treats heavy metals like Cd and Pb.  3. Genetic engineering can create designed microbes.",options:{a:"1 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"c",explanation:"1 and 3 are correct. Microbes cannot break down heavy metals."},
+  {id:225,year:"2017",category:C[8],q:"Biological Oxygen Demand (BOD) is a standard criterion for:",options:{a:"oxygen levels in blood",b:"oxygen in forest ecosystems",c:"pollution assay in aquatic ecosystems",d:"oxygen at high altitudes"},answer:"c",explanation:"Measures dissolved oxygen needed by microbes to break down organic waste in water."},
+  {id:226,year:"2015",category:C[8],q:"Railway bio-toilets:\n1. Initiated by fungal inoculum.  2. Ammonia and water vapour are only end products.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"d",explanation:"Neither. Uses anaerobic bacterial inoculum producing methane, CO2, and water."},
+  {id:227,year:"2013",category:C[8],q:"Found as pollutants in drinking water in some parts of India:\n1. Arsenic  2. Sorbitol  3. Fluoride  4. Formaldehyde  5. Uranium",options:{a:"1 and 3 only",b:"2, 4 and 5 only",c:"1, 3 and 5 only",d:"1, 2, 3, 4 and 5"},answer:"c",explanation:"Arsenic, fluoride, and uranium are documented groundwater contaminants in India."},
+  {id:228,year:"2011",category:C[8],q:"What are the effects of salinization on irrigated land?",options:{a:"Greatly increases crop production",b:"It makes some soils impermeable",c:"Raises the water table",d:"Fills air spaces with water"},answer:"b",explanation:"Excess sodium disperses clay particles, clogging pores and forming an impermeable crust."},
+  {id:229,year:"2011",category:C[8],q:"What is 'oilzapper'?",options:{a:"Eco-friendly technology for remediation of oily sludge and oil spills",b:"Under-sea oil exploration tech",c:"High biofuel maize variety",d:"Controls oil-well flames"},answer:"a",explanation:"Bacterial consortium developed by TERI and IOCL to degrade oily sludge and spills."},
+  {id:230,year:"2010",category:C[8],q:"Genetically manipulated bacterial strain used for treating oil spills:",options:{a:"Agrobacterium",b:"Clostridium",c:"Nitrosomonas",d:"Pseudomonas"},answer:"d",explanation:"Pseudomonas putida 'superbug' engineered by Ananda Mohan Chakrabarty (1971)."},
+  {id:231,year:"2010",category:C[8],q:"Why is mercury used in fluorescent electric lamps?",options:{a:"Makes light bright white",b:"Mercury causes emission of UV radiations when switched on",c:"Mercury converts UV into visible light",d:"None of the above"},answer:"b",explanation:"Excited mercury vapour emits UV radiation; the phosphor coating converts UV into visible light."},
+  {id:232,year:"2005",category:C[8],q:"What does virtual water (VW) imply?",options:{a:"Volume of heavy water required",b:"Volume of water required to produce a commodity or service",c:"Water saved by rainwater harvesting",d:"Water utilized by flood control"},answer:"b",explanation:"Term coined by Tony Allan for embedded water used in producing goods/services."},
+  {id:233,year:"2004",category:C[8],q:"Tarun Bharat Sangh (Alwar, Rajasthan) is famous for:",options:{a:"GM cotton",b:"Rehab of AIDS victims",c:"Rural women livelihood",d:"Rain-water harvesting"},answer:"d",explanation:"Led by Rajendra Singh ('Waterman of India'), reviving rivers with earthen johads."},
+  {id:234,year:"1998",category:C[8],q:"Water pollution in a river is measured by the dissolved amount of:",options:{a:"Chlorine",b:"Ozone",c:"Nitrogen",d:"Oxygen"},answer:"d",explanation:"Dissolved oxygen (DO) drops as organic pollution rises."},
+  {id:235,year:"1996",category:C[8],q:"Physico-chemical characteristics of water undergo changes due to:",options:{a:"aquatic macrophytes",b:"aquatic fungi",c:"effluents",d:"evapotranspiration"},answer:"c",explanation:"Domestic and industrial effluents alter temperature, pH, solids, oxygen, and toxins."},
+
+  // Ch 10 (Q236-Q247)
+  {id:236,year:"2021",category:C[9],q:"What is blue carbon?",options:{a:"Carbon captured by oceans and coastal ecosystems",b:"Carbon in forest biomass and farm soils",c:"Carbon in petroleum and natural gas",d:"Carbon in atmosphere"},answer:"a",explanation:"Stored by oceans, mangroves, seagrass meadows, and salt marshes."},
+  {id:237,year:"2019",category:C[9],q:"About 'methane hydrate' deposits:\n1. Global warming might trigger methane release.  2. Found in Arctic Tundra and under seafloor.  3. Methane oxidizes to CO2 in a decade or two.",options:{a:"1 and 2 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"d",explanation:"All three are correct (atmospheric methane lifetime ≈ 12 years)."},
+  {id:238,year:"2018",category:C[9],q:"Best description of 'carbon fertilization':",options:{a:"Increased plant growth due to increased CO2 in atmosphere",b:"Increased temperature due to CO2",c:"Increased ocean acidity",d:"Adaptation to climate change"},answer:"a",explanation:"Higher CO2 boosts photosynthesis/growth (strongest in C3 plants like wheat and rice)."},
+  {id:239,year:"2014",category:C[9],q:"Possible impact if global temperature rises beyond 3°C:\n1. Terrestrial biosphere tends toward net carbon source.  2. Widespread coral mortality.  3. All global wetlands permanently disappear.  4. Cereals impossible anywhere.",options:{a:"1 only",b:"1 and 2 only",c:"2, 3 and 4 only",d:"1, 2, 3 and 4"},answer:"b",explanation:"1 and 2 are correct. Not all wetlands disappear and cereals remain cultivable in many regions."},
+  {id:240,year:"2012",category:C[9],q:"CFCs are used in:\n1. Plastic foams  2. Tubeless tyres  3. Cleaning electronic components  4. Aerosol cans",options:{a:"1, 2 and 3 only",b:"4 only",c:"1, 3 and 4 only",d:"1, 2, 3 and 4"},answer:"c",explanation:"1, 3, and 4. Tubeless tyres do not use CFCs."},
+  {id:241,year:"2012",category:C[9],q:"Why is ocean acidification a concern?\n1. Calcareous phytoplankton.  2. Coral reefs.  3. Animals with phytoplanktonic larvae.  4. Cloud seeding/formation.",options:{a:"1, 2 and 3 only",b:"2 only",c:"1 and 3 only",d:"1, 2, 3 and 4"},answer:"a",explanation:"1, 2, and 3 are affected by reduced carbonate ions. No established direct effect on cloud formation."},
+  {id:242,year:"2012",category:C[9],q:"Increasing CO2 raises atmospheric temperature because it absorbs:",options:{a:"water vapour of air",b:"ultraviolet solar radiation",c:"all solar radiations",d:"the infrared part of the solar radiation"},answer:"d",explanation:"CO2 absorbs long-wave infrared radiation and re-emits it toward the surface."},
+  {id:243,year:"2011",category:C[9],q:"Reason for Antarctic ozone hole formation:",options:{a:"Tropospheric turbulence + CFCs",b:"Prominent polar front and stratospheric clouds + inflow of CFCs",c:"Absence of polar front + methane/CFCs",d:"Increased temperature at polar region"},answer:"b",explanation:"Polar vortex and polar stratospheric clouds (below −78°C) activate chlorine from CFCs."},
+  {id:244,year:"2011",category:C[9],q:"A lot of increased atmospheric CO2 does not remain in lower atmosphere because of:\n1. Escape into outer stratosphere.  2. Photosynthesis by ocean phytoplankton.  3. Trapping in polar ice caps.",options:{a:"1 and 2",b:"2 only",c:"2 and 3",d:"3 only"},answer:"b",explanation:"Only 2 (ocean biological pump absorbs ~25% of human CO2 emissions)."},
+  {id:245,year:"2010",category:C[9],q:"Which contribute to atmospheric warming?\n1. Soot  2. Sulphur hexafluoride  3. Water vapour",options:{a:"1 and 2 only",b:"3 only",c:"2 and 3 only",d:"1, 2 and 3"},answer:"d",explanation:"All three contribute (black carbon, SF6 GWP >23,000, water vapour feedback)."},
+  {id:246,year:"2008",category:C[9],q:"Sources of methane:\n1. Rice fields  2. Coal mining  3. Domestic animals  4. Wetlands",options:{a:"1 and 4 only",b:"2 and 3 only",c:"1, 2 and 3 only",d:"1, 2, 3 and 4"},answer:"d",explanation:"All four are major methane sources."},
+  {id:247,year:"2008",category:C[9],q:"Sources of methane (repeated entry in PDF):\n1. Rice fields  2. Coal mining  3. Domestic animals  4. Wetlands",options:{a:"1 and 4 only",b:"2 and 3 only",c:"1, 2 and 3 only",d:"1, 2, 3 and 4"},answer:"d",explanation:"All four are major methane sources."},
+
+  // Ch 11 (Q248-Q282)
+  {id:248,year:"2026",provisional:true,category:C[10],q:"First Plan Vivo certified REDD+ project in India:",options:{a:"Uttarakhand REDD+ project",b:"ICFRE-ICIMOD Transboundary REDD+ project",c:"Khasi Hills Community REDD+ project",d:"Sikkim Mamley Kamrang Community REDD+ project"},answer:"c",explanation:"Provisional 2026 key: Khasi Hills Community REDD+ project (Meghalaya), registered under Plan Vivo in 2013."},
+  {id:249,year:"2026",provisional:true,category:C[10],q:"I: LT-LEDS is crucial for net-zero 2070.\nII: BUR-4 (Dec 2024) recorded ~8% drop in 2020 GHG over 2019.\nIII: Climate-resilient dev depends on quick short-term emission cuts.\nCorrect relationships: 1. I supported by II  2. III contradicts I  3. I & III establish long-term sustainability.",options:{a:"1 only",b:"1 and 2",c:"2 and 3",d:"3 only"},answer:"b",explanation:"Provisional 2026 key: 1 and 2 hold. LT-LEDS is gradual/long-term, so III contradicts it."},
+  {id:250,year:"2025",category:C[10],q:"I: At COP28, India refrained from signing 'Declaration on Climate and Health'.\nII: It is a binding declaration.\nIII: Decarbonizing health sector may compromise India's health-system resilience.",options:{a:"Both II and III correct and both explain I",b:"Both II and III correct, only one explains I",c:"Only one of II and III correct and explains I",d:"Neither II nor III correct"},answer:"c",explanation:"I and III are correct and III explains I. The COP28 declaration is non-binding (II is false)."},
+  {id:251,year:"2025",category:C[10],q:"I: Article 6 of Paris Agreement is frequently discussed.\nII: Sets out principles of carbon markets.\nIII: Promotes inter-country non-market strategies.",options:{a:"Both II and III correct and both explain I",b:"Both II and III correct, only one explains I",c:"Only one of II and III correct and explains I",d:"Neither II nor III correct"},answer:"a",explanation:"Articles 6.2 & 6.4 cover carbon markets; Article 6.8 covers non-market approaches. Both explain I."},
+  {id:252,year:"2025",category:C[10],q:"With reference to 'Direct Air Capture' (DAC):\nI. Carbon sequestration.  II. Plastic production & food processing.  III. Synthetic low-carbon aviation fuel with hydrogen.",options:{a:"I and II only",b:"III only",c:"I, II and III",d:"None"},answer:"c",explanation:"All three are valid applications of Direct Air Capture."},
+  {id:253,year:"2025",category:C[10],q:"I: India's CO2 emissions < 0.5 t CO2/capita.\nII: Ranks 2nd in Asia-Pacific in fuel-combustion CO2.\nIII: Electricity & heat producers are largest source in India.",options:{a:"I and III only",b:"II only",c:"II and III only",d:"I, II and III"},answer:"c",explanation:"II and III are correct. India's per-capita CO2 is ~2 tonnes, not <0.5 tonnes."},
+  {id:254,year:"2023",disputed:true,category:C[10],q:"I: Carbon markets are likely to be one of the most widespread tools against climate change.\nII: Carbon markets transfer resources from private sector to the State.",options:{a:"Both I and II correct, II explains I",b:"Both I and II correct, II does not explain I",c:"I correct, II incorrect",d:"I incorrect, II correct"},answer:"b",explanation:"Disputed key (UPSC key: b). Both are correct, but markets spread for least-cost abatement, not revenue."},
+  {id:255,year:"2023",category:C[10],q:"Discussed for carbon capture and sequestration:\n1. Basalt rock on farmlands  2. Ocean alkalinity enhancement with lime  3. Pumping CO2 into subterranean mines as carbonated water",options:{a:"Only one",b:"Only two",c:"All three",d:"None"},answer:"c",explanation:"All three: enhanced rock weathering, ocean alkalinity enhancement, and mineral carbonation."},
+  {id:256,year:"2022",category:C[10],q:"'Climate Action Tracker' is a:",options:{a:"Database created by coalition of research organisations",b:"Wing of IPCC",c:"Committee under UNFCCC",d:"Agency of UNEP and World Bank"},answer:"a",explanation:"Independent scientific analysis by Climate Analytics and NewClimate Institute since 2009."},
+  {id:257,year:"2022",category:C[10],q:"1. Climate Group is an international non-profit.  2. IEA + Climate Group launched EP100.  3. EP100 drives energy efficiency.  4. Some Indian companies are members.  5. IEA is secretariat to Under2 Coalition.",options:{a:"1, 2, 4 and 5",b:"1, 3 and 4 only",c:"2, 3 and 5 only",d:"1, 2, 3, 4 and 5"},answer:"b",explanation:"1, 3, and 4 are correct. EP100 is with Alliance to Save Energy; Climate Group is Under2 secretariat."},
+  {id:258,year:"2021",category:C[10],q:"'New York Declaration on Forests':\n1. First endorsed at UN Climate Summit 2014.  2. Global timeline to end forest loss.  3. Legally binding.  4. Endorsed by govts, companies & indigenous communities.  5. India signed at inception.",options:{a:"1, 2 and 4",b:"1, 3 and 5",c:"3 and 4",d:"2 and 5"},answer:"a",explanation:"1, 2, and 4 are correct. It is voluntary (non-binding) and India did not sign at inception."},
+  {id:259,year:"2020",category:C[10],q:"Best description of 'Social Cost of Carbon':",options:{a:"long-term damage done by a tonne of CO2 emissions in a given year",b:"fossil fuel requirement of a country",c:"efforts by a climate refugee",d:"individual carbon footprint"},answer:"a",explanation:"Monetary estimate of long-term climate damage per extra tonne of CO2 emitted in a year."},
+  {id:260,year:"2019",category:C[10],q:"Cirrus cloud thinning and stratospheric sulphate aerosol injection are suggested for:",options:{a:"Creating artificial rains",b:"Reducing tropical cyclones",c:"Reducing solar wind effects",d:"Reducing the global warming"},answer:"d",explanation:"Both are climate geoengineering proposals to cool Earth and reduce global warming."},
+  {id:261,year:"2018",category:C[10],q:"'Momentum for Change: Climate Neutral Now' is launched by:",options:{a:"IPCC",b:"UNEP Secretariat",c:"UNFCCC Secretariat",d:"WMO"},answer:"c",explanation:"Launched by the UNFCCC Secretariat."},
+  {id:262,year:"2017",category:C[10],q:"Potential sites for carbon sequestration:\n1. Abandoned coal seams  2. Depleted oil and gas reservoirs  3. Subterranean deep saline formations",options:{a:"1 and 2 only",b:"3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"d",explanation:"All three are recognised geological carbon storage sites."},
+  {id:263,year:"2017",category:C[10],q:"'Global Climate Change Alliance':\n1. EU initiative.  2. Technical & financial support to developing countries.  3. Coordinated by WRI and WBCSD.",options:{a:"1 and 2 only",b:"3 only",c:"2 and 3 only",d:"1, 2 and 3"},answer:"a",explanation:"1 and 2 are correct. Managed by the European Commission (WRI/WBCSD run GHG Protocol)."},
+  {id:264,year:"2017",category:C[10],q:"1. CCAC is a unique initiative of G20.  2. Focuses on methane, black carbon and HFCs.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"b",explanation:"Only 2 is correct. CCAC was launched by UNEP and 6 countries (not G20); India joined in 2019."},
+  {id:265,year:"2016",category:C[10],q:"'Intended Nationally Determined Contributions' (INDCs) refer to:",options:{a:"European refugee pledges",b:"plan of action outlined by countries to combat climate change",c:"AIIB capital contribution",d:"SDG action plans"},answer:"b",explanation:"National climate pledges submitted ahead of Paris COP21 (2015)."},
+  {id:266,year:"2016",category:C[10],q:"1. Annex-I Countries : Cartagena Protocol  2. Certified Emissions Reductions : Nagoya Protocol  3. Clean Development Mechanism : Kyoto Protocol",options:{a:"1 and 2 only",b:"2 and 3 only",c:"3 only",d:"1, 2 and 3"},answer:"c",explanation:"Only 3 is correct (Article 12 of Kyoto Protocol)."},
+  {id:267,year:"2016",category:C[10],q:"UN-REDD+ Programme contributes to:\n1. Protection of biodiversity  2. Resilience of forest ecosystems  3. Poverty reduction",options:{a:"1 and 2 only",b:"3 only",c:"2 and 3 only",d:"1, 2 and 3"},answer:"d",explanation:"All three are recognised benefits of properly designed REDD+."},
+  {id:268,year:"2016",category:C[10],q:"Paris Agreement (2015):\n1. Signed by all UN members, effective 2017.  2. Limit rise to 2°C / 1.5°C.  3. $1000 billion/yr from 2020.",options:{a:"1 and 3 only",b:"2 only",c:"2 and 3 only",d:"1, 2 and 3"},answer:"b",explanation:"Only 2 is correct. Entered into force Nov 2016; finance target was $100 bn/yr (not $1,000 bn)."},
+  {id:269,year:"2015",category:C[10],q:"'Green Climate Fund':\n1. Assists developing countries in adaptation and mitigation.  2. Founded under UNEP, OECD, ADB and World Bank.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"a",explanation:"Only 1 is correct. Established by UNFCCC parties at COP16 Cancun (2010), HQ Songdo, South Korea."},
+  {id:270,year:"2015",category:C[10],q:"'BioCarbon Fund Initiative for Sustainable Forest Landscapes' is managed by:",options:{a:"Asian Development Bank",b:"International Monetary Fund",c:"UNEP",d:"World Bank"},answer:"d",explanation:"Managed by the World Bank (launched 2013)."},
+  {id:271,year:"2015",category:C[10],q:"'Forest Carbon Partnership Facility':\n1. Global partnership of govts, business, civil society, indigenous peoples.  2. Grants to universities/scientists.  3. Assists countries in REDD+.",options:{a:"1 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"c",explanation:"1 and 3 are correct; it does not grant forestry research aid to individual scientists/universities."},
+  {id:272,year:"2012",category:C[10],q:"National Water Mission:\n1. Recycling urban waste-water.  2. Coastal city desalination/ocean water tech.  3. Interlinking all Himalayan & peninsular rivers.  4. Reimbursing borewell costs.",options:{a:"1 only",b:"1 and 2 only",c:"3 and 4 only",d:"1, 2, 3 and 4"},answer:"b",explanation:"1 and 2 are correct under NAPCC's National Water Mission."},
+  {id:273,year:"2011",category:C[10],q:"Which statement about 'carbon credits' is NOT correct?",options:{a:"Ratified in conjunction with Kyoto Protocol",b:"Awarded for reducing GHGs below quota",c:"Goal is to limit CO2 increase",d:"Traded at a price fixed from time to time by UNEP"},answer:"d",explanation:"Carbon credit prices are determined by market supply and demand, not fixed by UNEP."},
+  {id:274,year:"2010",category:C[10],q:"The UNFCCC treaty was drawn at:",options:{a:"Stockholm, 1972",b:"UN Conference on Environment and Development, Rio de Janeiro, 1992",c:"Johannesburg, 2002",d:"Copenhagen, 2009"},answer:"b",explanation:"Adopted in May 1992 and opened for signature at the Rio Earth Summit (June 1992)."},
+  {id:275,year:"2010",category:C[10],q:"Limitations of India in mitigating global warming:\n1. Alternate technologies not sufficiently available.  2. Cannot invest huge R&D funds.  3. Developed countries set up polluting industries in India.",options:{a:"1 and 2 only",b:"2 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"a",explanation:"1 and 2 are accepted limitations."},
+  {id:276,year:"2009",category:C[10],q:"Market-driven UNFCCC device helping developing countries adopt cleaner technologies:",options:{a:"Carbon Footprint",b:"Carbon Credit Rating",c:"Clean Development Mechanism",d:"Emission Reduction Norm"},answer:"c",explanation:"Clean Development Mechanism (Article 12 of Kyoto Protocol)."},
+  {id:277,year:"2009",category:C[10],q:"The concept of carbon credit originated from:",options:{a:"Earth Summit, Rio de Janeiro",b:"Kyoto Protocol",c:"Montreal Protocol",d:"G-8 Summit, Heiligendamm"},answer:"b",explanation:"Kyoto Protocol (1997) created Emissions Trading, JI, and CDM."},
+  {id:278,year:"2009",category:C[10],q:"Which country's parliament passed 'The Climate Change Accountability Bill' in mid-2008?",options:{a:"Australia",b:"Canada",c:"Germany",d:"Japan"},answer:"b",explanation:"Canada's House of Commons passed Bill C-377 in June 2008."},
+  {id:279,year:"2008",category:C[10],q:"1. CDM is one of the Kyoto Protocol mechanisms.  2. Under CDM, projects pertain only to Annex-I countries.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"a",explanation:"Only 1 is correct. CDM projects are hosted in non-Annex I (developing) countries."},
+  {id:280,year:"2006",category:C[10],q:"First country in the world to propose a carbon tax for its people to address global warming:",options:{a:"Australia",b:"Germany",c:"Japan",d:"New Zealand"},answer:"d",explanation:"New Zealand proposed a NZ$15/tonne carbon tax (later replaced by an ETS in 2008)."},
+  {id:281,year:"2005",category:C[10],q:"1. Kyoto Protocol came into force in 2005.  2. Deals primarily with ozone depletion.  3. Methane is more harmful GHG than CO2.",options:{a:"1 and 2",b:"1 and 3",c:"1 only",d:"3 only"},answer:"b",explanation:"1 and 3 are correct. Ozone depletion is under the Montreal Protocol."},
+  {id:282,year:"1998",category:C[10],q:"World Environment Conference to discuss global warming in 1997 was held in:",options:{a:"Stockholm",b:"Rio de Janeiro",c:"Paris",d:"Kyoto"},answer:"d",explanation:"COP3 in Kyoto, Japan (Dec 1997) adopted the Kyoto Protocol."},
+
+  // Ch 12 (Q283-Q300)
+  {id:283,year:"2026",provisional:true,category:C[11],q:"Regarding Green Hydrogen:\n1. Obtained from natural gas reforming with CCS.  2. Produced via electrolysis using renewable electricity.  3. National Green Hydrogen Mission aims for ~50 MMT annual GHG abatement by 2030.",options:{a:"1 only",b:"2 and 3 only",c:"2 only",d:"1, 2 and 3"},answer:"b",explanation:"Provisional 2026 key: 2 and 3 are correct. Natural gas + CCS is BLUE hydrogen."},
+  {id:284,year:"2025",category:C[11],q:"I: Between Brazil and USA, Brazil produces more ethanol.\nII: USA uses corn; Brazil uses sugarcane.",options:{a:"Both I and II correct, II explains I",b:"Both I and II correct, II does not explain I",c:"I correct, II incorrect",d:"I incorrect, II correct"},answer:"d",explanation:"I is false (USA produces more than half of global ethanol). II is true."},
+  {id:285,year:"2025",category:C[11],q:"PM Surya Ghar Muft Bijli Yojana:\nI. 1 crore residential solar rooftops.  II. Grassroot training by MNRE.  III. >3 lakh skilled manpower target.",options:{a:"I and II only",b:"I and III only",c:"II and III only",d:"I, II and III"},answer:"d",explanation:"All three statements are correct (launched Feb 2024)."},
+  {id:286,year:"2024",category:C[11],q:"Feedstock for Sustainable Aviation Fuel (SAF):\n1. Agricultural residues  2. Corn grain  3. Wastewater treatment sludge  4. Wood mill waste",options:{a:"1 and 2 only",b:"3 and 4 only",c:"1, 2, 3 and 4",d:"1, 3 and 4 only"},answer:"c",explanation:"All four can be converted into SAF via cellulosic, alcohol-to-jet, hydrothermal liquefaction, or Fischer–Tropsch routes."},
+  {id:287,year:"2024",category:C[11],q:"How many are 'Distributed Energy Resources'?\n1. Battery storage  2. Biomass generators  3. Fuel cells  4. Rooftop solar PV",options:{a:"Only one",b:"Only two",c:"Only three",d:"All four"},answer:"d",explanation:"All four are modular distributed energy resources."},
+  {id:288,year:"2023",category:C[11],q:"Green hydrogen helps decarbonize how many of:\n1. Fertilizer plants  2. Oil refineries  3. Steel plants?",options:{a:"Only one",b:"Only two",c:"All three",d:"None"},answer:"c",explanation:"All three hard-to-abate sectors are prime targets of the National Green Hydrogen Mission."},
+  {id:289,year:"2022",category:C[11],q:"1. Gujarat has largest solar park in India.  2. Kerala has fully solar powered International Airport.  3. Goa has largest floating solar PV project.",options:{a:"1 and 2",b:"2 only",c:"1 and 3",d:"3 only"},answer:"b",explanation:"Only 2 is correct (Cochin International Airport, 2015). Largest solar park was Bhadla (Rajasthan); largest floating solar was Ramagundam (Telangana)."},
+  {id:290,year:"2020",category:C[11],q:"National Policy on Biofuels raw materials:\n1. Cassava  2. Damaged wheat grains  3. Groundnut seeds  4. Horse gram  5. Rotten potatoes  6. Sugar beet",options:{a:"1, 2, 5 and 6 only",b:"1, 3, 4 and 6 only",c:"2, 3, 4 and 5 only",d:"1, 2, 3, 4, 5 and 6"},answer:"a",explanation:"1, 2, 5, and 6. Groundnut (oilseed) and horse gram (pulse) are not listed."},
+  {id:291,year:"2019",category:C[11],q:"Hydrogen-enriched CNG (H-CNG):\n1. Eliminates CO emissions.  2. Reduces CO2 & hydrocarbons.  3. Up to 1/5th by volume hydrogen blended.  4. Less expensive than CNG.",options:{a:"1 only",b:"2 and 3 only",c:"4 only",d:"1, 2, 3 and 4"},answer:"b",explanation:"2 and 3 are correct (reduces CO without eliminating it; costlier than CNG)."},
+  {id:292,year:"2017",category:C[11],q:"Limitations of algae-based biofuels in developing countries:\n1. Possible in seas only.  2. Requires high expertise/tech.  3. Large-scale facilities raise ecological/social concerns.",options:{a:"1 and 2 only",b:"2 and 3 only",c:"3 only",d:"1, 2 and 3"},answer:"b",explanation:"2 and 3 are correct. Algae can grow on land in ponds/photobioreactors too."},
+  {id:293,year:"2016",category:C[11],q:"BEE Star Label applies to:\n1. Ceiling fans  2. Electric geysers  3. Tubular fluorescent lamps",options:{a:"1 and 2 only",b:"3 only",c:"2 and 3 only",d:"1, 2 and 3"},answer:"d",explanation:"All three carry BEE Star Labels."},
+  {id:294,year:"2016",category:C[11],q:"1. International Solar Alliance launched at COP21 (2015).  2. Includes all UN member countries.",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"a",explanation:"Only 1 is correct. Membership requires signing/ratifying the Framework Agreement."},
+  {id:295,year:"2015",category:C[11],q:"IREDA:\n1. Public Limited Government Company.  2. Non-Banking Financial Company (NBFC).",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"c",explanation:"Both statements are correct."},
+  {id:296,year:"2012",category:C[11],q:"Biomass gasification:\n1. Coconut shells, groundnut shells & rice husk usable.  2. Generates H2 and CO2 only.  3. Not usable in IC engines.",options:{a:"1 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"a",explanation:"Only 1 is correct. Producer gas also contains CO, CH4, N2, and can run IC engines."},
+  {id:297,year:"2011",category:C[11],q:"Bio-asphalt:\n1. Not based on fossil fuels.  2. Made from non-renewable resources.  3. Made from organic wastes.  4. Eco-friendly road surfacing.",options:{a:"1, 2 and 3 only",b:"1, 3 and 4 only",c:"2 and 4 only",d:"1, 2, 3 and 4"},answer:"b",explanation:"1, 3, and 4 are correct. Made from renewable resources, not non-renewable."},
+  {id:298,year:"2011",category:C[11],q:"Microbial fuel cells:\n1. Living organisms as catalysts.  2. Inorganic materials as substrates.  3. Wastewater treatment + electricity.",options:{a:"1 only",b:"2 and 3 only",c:"1 and 3 only",d:"1, 2 and 3"},answer:"c",explanation:"1 and 3 are correct. They use organic substrates."},
+  {id:299,year:"2010",category:C[11],q:"Why Pongamia pinnata is a good biodiesel option:\n1. Grows naturally in arid India.  2. Seeds rich in lipid (~half oleic acid).",options:{a:"1 only",b:"2 only",c:"Both 1 and 2",d:"Neither 1 nor 2"},answer:"c",explanation:"Both statements are correct."},
+  {id:300,year:"2010",category:C[11],q:"Which energy crop can be cultivated for ethanol?",options:{a:"Jatropha",b:"Maize",c:"Pongamia",d:"Sunflower"},answer:"b",explanation:"Maize (starch) yields ethanol; Jatropha, Pongamia, and sunflower yield biodiesel."}
+];
+
+const STORAGE_KEY = 'upsc_env_eco_q1_300';
+let state = { answers: {}, marked: [], category: 'All', status: 'All', currentIndex: 0 };
+try {
+  const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+  if (saved && typeof saved === 'object') {
+    state = {
+      answers: saved.answers || {},
+      marked: Array.isArray(saved.marked) ? saved.marked : [],
+      category: saved.category || 'All',
+      status: saved.status || 'All',
+      currentIndex: typeof saved.currentIndex === 'number' ? saved.currentIndex : 0
+    };
+  }
+} catch (_) {}
+
+let filteredQuestions = [];
+let pendingResetScope = null;
+let paletteCollapsed = false;
+
+function init() {
+  const select = document.getElementById('categorySelect');
+  C.forEach(cat => {
+    const count = questions.filter(q => q.category === cat).length;
+    const opt = document.createElement('option');
+    opt.value = cat;
+    opt.textContent = `${cat} (${count})`;
+    select.appendChild(opt);
+  });
+
+  if ([...select.options].some(o => o.value === state.category)) {
+    select.value = state.category;
+  } else {
+    state.category = 'All';
+    select.value = 'All';
+  }
+  const stSel = document.getElementById('statusSelect');
+  stSel.value = [...stSel.options].some(o => o.value === state.status) ? state.status : 'All';
+
+  applyFilter(false);
+  setupKeyboard();
+}
+
+function saveProgress() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (_) {}
+  const el = document.getElementById('saveStatus');
+  el.innerHTML = '<span class="save-dot"></span> Saved just now';
+  clearTimeout(window._saveTimer);
+  window._saveTimer = setTimeout(() => {
+    el.innerHTML = '<span class="save-dot"></span> Saved locally';
+  }, 1200);
+}
+
+function filterQuestions() {
+  state.category = document.getElementById('categorySelect').value;
+  state.status = document.getElementById('statusSelect').value;
+  state.currentIndex = 0;
+  applyFilter(true);
+}
+
+function resetFilters() {
+  document.getElementById('categorySelect').value = 'All';
+  document.getElementById('statusSelect').value = 'All';
+  filterQuestions();
+}
+
+function showMarkedOnly() {
+  document.getElementById('categorySelect').value = 'All';
+  document.getElementById('statusSelect').value = 'Marked';
+  filterQuestions();
+}
+
+function togglePalette() {
+  paletteCollapsed = !paletteCollapsed;
+  document.getElementById('palette-body').classList.toggle('hidden', paletteCollapsed);
+  document.getElementById('palette-toggle-btn').textContent = paletteCollapsed ? 'Show' : 'Hide';
+}
+
+function applyFilter(shouldSave) {
+  filteredQuestions = questions.filter(q => {
+    if (state.category !== 'All' && q.category !== state.category) return false;
+    const ans = state.answers[q.id];
+    const isMarked = state.marked.includes(q.id);
+    if (state.status === 'Attempted') return !!ans;
+    if (state.status === 'Unattempted') return !ans;
+    if (state.status === 'Correct') return !q.dropped && ans === q.answer;
+    if (state.status === 'Incorrect') return !q.dropped && !!ans && ans !== q.answer;
+    if (state.status === 'Marked') return isMarked;
+    return true;
+  });
+  if (state.currentIndex >= filteredQuestions.length) {
+    state.currentIndex = Math.max(0, filteredQuestions.length - 1);
+  }
+  if (shouldSave) saveProgress();
+  renderQuestion();
+  renderPalette();
+  updateStats();
+}
+
+function renderQuestion() {
+  const empty = document.getElementById('empty-state');
+  const active = document.getElementById('active-question');
+  if (filteredQuestions.length === 0) {
+    empty.classList.remove('hidden');
+    active.classList.add('hidden');
+    return;
+  }
+  empty.classList.add('hidden');
+  active.classList.remove('hidden');
+
+  const q = filteredQuestions[state.currentIndex];
+  const selected = state.answers[q.id];
+  const isMarked = state.marked.includes(q.id);
+
+  document.getElementById('q-category').textContent = q.category;
+  document.getElementById('q-year').textContent = `UPSC ${q.year}`;
+  document.getElementById('q-counter').textContent = `Q${q.id} (${state.currentIndex + 1} of ${filteredQuestions.length})`;
+  document.getElementById('q-text').textContent = q.q;
+
+  document.getElementById('q-provisional').classList.toggle('hidden', !q.provisional);
+  document.getElementById('q-disputed').classList.toggle('hidden', !q.disputed);
+  document.getElementById('q-dropped').classList.toggle('hidden', !q.dropped);
+  document.getElementById('q-review-badge').classList.toggle('hidden', !isMarked);
+
+  const btnReview = document.getElementById('btn-review');
+  if (isMarked) {
+    btnReview.classList.add('is-marked');
+    btnReview.innerHTML = '&#9733; Unmark Review';
+  } else {
+    btnReview.classList.remove('is-marked');
+    btnReview.innerHTML = '&#9734; Mark for Review';
+  }
+
+  const optWrap = document.getElementById('options-container');
+  optWrap.innerHTML = '';
+
+  ['a', 'b', 'c', 'd'].forEach(key => {
+    const btn = document.createElement('button');
+    btn.className = 'opt-btn';
+    if (selected) {
+      btn.disabled = true;
+      if (key === q.answer) btn.classList.add('correct');
+      else if (key === selected && key !== q.answer) btn.classList.add('wrong');
+      else btn.classList.add('dimmed');
+    } else {
+      btn.onclick = () => selectAnswer(q.id, key);
+    }
+    btn.innerHTML = `<span class="opt-key">${key}</span><span>${q.options[key]}</span>`;
+    optWrap.appendChild(btn);
+  });
+
+  const banner = document.getElementById('feedback-banner');
+  const expBox = document.getElementById('explanation-box');
+  const expText = document.getElementById('explanation-text');
+  const btnClear = document.getElementById('btn-clear');
+
+  if (selected) {
+    btnClear.disabled = false;
+    banner.classList.remove('hidden', 'ok', 'bad', 'drop');
+    if (q.dropped) {
+      banner.classList.add('drop');
+      banner.innerHTML = `&#9888; Dropped by UPSC from final key. Reference answer: (${q.answer.toUpperCase()}).`;
+    } else if (selected === q.answer) {
+      banner.classList.add('ok');
+      banner.innerHTML = `&#10004; Correct! Option (${q.answer.toUpperCase()}) is the right answer.`;
+    } else {
+      banner.classList.add('bad');
+      banner.innerHTML = `&#10006; Incorrect. You chose (${selected.toUpperCase()}). Correct answer: (${q.answer.toUpperCase()}) ${q.options[q.answer]}`;
+    }
+    expText.textContent = q.explanation;
+    expBox.classList.remove('hidden');
+  } else {
+    btnClear.disabled = true;
+    banner.classList.add('hidden');
+    expBox.classList.add('hidden');
+  }
+
+  document.getElementById('btn-prev').disabled = state.currentIndex === 0;
+  document.getElementById('btn-next').disabled = state.currentIndex === filteredQuestions.length - 1;
+}
+
+function selectAnswer(qId, key) {
+  state.answers[qId] = key;
+  saveProgress();
+  renderQuestion();
+  renderPalette();
+  updateStats();
+}
+
+function toggleMarkReview() {
+  const q = filteredQuestions[state.currentIndex];
+  if (!q) return;
+  const idx = state.marked.indexOf(q.id);
+  if (idx > -1) state.marked.splice(idx, 1);
+  else state.marked.push(q.id);
+  saveProgress();
+  if (state.status === 'Marked') applyFilter(false);
+  else {
+    renderQuestion();
+    renderPalette();
+    updateStats();
+  }
+}
+
+function clearCurrentOption() {
+  const q = filteredQuestions[state.currentIndex];
+  if (!q || !state.answers[q.id]) return;
+  delete state.answers[q.id];
+  saveProgress();
+  renderQuestion();
+  renderPalette();
+  updateStats();
+}
+
+function prevQuestion() {
+  if (state.currentIndex > 0) {
+    state.currentIndex--;
+    saveProgress();
+    renderQuestion();
+    renderPalette();
+  }
+}
+
+function nextQuestion() {
+  if (state.currentIndex < filteredQuestions.length - 1) {
+    state.currentIndex++;
+    saveProgress();
+    renderQuestion();
+    renderPalette();
+  }
+}
+
+function jumpTo(idx) {
+  state.currentIndex = idx;
+  saveProgress();
+  renderQuestion();
+  renderPalette();
+}
+
+function renderPalette() {
+  const container = document.getElementById('palette-container');
+  container.innerHTML = '';
+  filteredQuestions.forEach((q, idx) => {
+    const btn = document.createElement('button');
+    btn.className = 'pal-btn';
+    const ans = state.answers[q.id];
+    if (ans) {
+      if (q.dropped) btn.classList.add('p-drop');
+      else btn.classList.add(ans === q.answer ? 'p-ok' : 'p-bad');
+    }
+    if (state.marked.includes(q.id)) btn.classList.add('p-marked');
+    if (idx === state.currentIndex) btn.classList.add('p-active');
+    btn.textContent = q.id;
+    btn.title = `Q${q.id} (UPSC ${q.year})${state.marked.includes(q.id) ? ' — Marked for Review' : ''}`;
+    btn.onclick = () => jumpTo(idx);
+    container.appendChild(btn);
+  });
+}
+
+function updateStats() {
+  let answered = 0, correct = 0, wrong = 0, marked = 0;
+  filteredQuestions.forEach(q => {
+    const ans = state.answers[q.id];
+    if (ans) {
+      answered++;
+      if (!q.dropped) {
+        if (ans === q.answer) correct++;
+        else wrong++;
+      }
+    }
+    if (state.marked.includes(q.id)) marked++;
+  });
+  const graded = correct + wrong;
+  const acc = graded > 0 ? Math.round((correct / graded) * 100) : 0;
+  document.getElementById('stat-total').textContent = filteredQuestions.length;
+  document.getElementById('stat-answered').textContent = `${answered}/${filteredQuestions.length}`;
+  document.getElementById('stat-correct').textContent = correct;
+  document.getElementById('stat-wrong').textContent = wrong;
+  document.getElementById('stat-marked').textContent = marked;
+  document.getElementById('stat-accuracy').textContent = `${acc}%`;
+}
+
+function renderAnalysis() {
+  let total = questions.length, attempted = 0, correct = 0, wrong = 0, marked = state.marked.length;
+  const map = {};
+  C.forEach(c => { map[c] = { total: 0, attempted: 0, correct: 0, wrong: 0, marked: 0 }; });
+
+  questions.forEach(q => {
+    map[q.category].total++;
+    const ans = state.answers[q.id];
+    if (ans) {
+      attempted++;
+      map[q.category].attempted++;
+      if (!q.dropped) {
+        if (ans === q.answer) { correct++; map[q.category].correct++; }
+        else { wrong++; map[q.category].wrong++; }
+      }
+    }
+    if (state.marked.includes(q.id)) map[q.category].marked++;
+  });
+
+  const graded = correct + wrong;
+  document.getElementById('an-total').textContent = total;
+  document.getElementById('an-attempted').textContent = attempted;
+  document.getElementById('an-correct').textContent = correct;
+  document.getElementById('an-wrong').textContent = wrong;
+  document.getElementById('an-marked').textContent = marked;
+  document.getElementById('an-accuracy').textContent = `${graded > 0 ? Math.round((correct / graded) * 100) : 0}%`;
+
+  const tbody = document.getElementById('analysis-body');
+  tbody.innerHTML = '';
+
+  C.forEach(cat => {
+    const d = map[cat];
+    const g = d.correct + d.wrong;
+    const acc = g > 0 ? Math.round((d.correct / g) * 100) : 0;
+    const prog = d.total > 0 ? Math.round((d.attempted / d.total) * 100) : 0;
+    const color = d.attempted === 0 ? '#cbd5e1' : acc >= 70 ? '#10b981' : acc >= 40 ? '#f59e0b' : '#ef4444';
+
+    const tr = document.createElement('tr');
+    tr.innerHTML = `
+      <td><strong>${cat}</strong></td>
+      <td class="center">${d.total}</td>
+      <td class="center">${d.attempted}</td>
+      <td class="center" style="color:var(--green-600);font-weight:700;">${d.correct}</td>
+      <td class="center" style="color:var(--red-600);font-weight:700;">${d.wrong}</td>
+      <td class="center" style="color:var(--purple-600);font-weight:700;">${d.marked}</td>
+      <td class="center" style="font-weight:800;">${acc}%</td>
+      <td>
+        <div class="prog-track"><div class="prog-fill" style="width:${prog}%;background:${color};"></div></div>
+        <div style="font-size:0.7rem;color:var(--muted);margin-top:2px;">${prog}% completed</div>
+      </td>
+    `;
+    tbody.appendChild(tr);
+  });
+}
+
+function switchTab(tab) {
+  const isQuiz = tab === 'quiz';
+  document.getElementById('section-quiz').classList.toggle('hidden', !isQuiz);
+  document.getElementById('section-analysis').classList.toggle('hidden', isQuiz);
+  document.getElementById('tab-quiz').classList.toggle('active', isQuiz);
+  document.getElementById('tab-analysis').classList.toggle('active', !isQuiz);
+  if (!isQuiz) renderAnalysis();
+}
+
+function openResetModal(scope) {
+  pendingResetScope = scope;
+  const title = document.getElementById('modalTitle');
+  const msg = document.getElementById('modalMessage');
+  if (scope === 'category' && state.category !== 'All') {
+    title.textContent = 'Reattempt Selected Chapter?';
+    msg.textContent = `This will clear all saved answers and review marks in "${state.category}" so you can practice it again from scratch.`;
+  } else {
+    pendingResetScope = 'all';
+    title.textContent = 'Reattempt Full Quiz?';
+    msg.textContent = 'This will clear all 300 saved answers and review marks (Q1–Q300) and reset your progress to Q1.';
+  }
+  document.getElementById('resetModal').classList.remove('hidden');
+}
+
+function closeResetModal() {
+  document.getElementById('resetModal').classList.add('hidden');
+  pendingResetScope = null;
+}
+
+function confirmReset() {
+  if (pendingResetScope === 'category' && state.category !== 'All') {
+    const ids = questions.filter(q => q.category === state.category).map(q => q.id);
+    ids.forEach(id => { delete state.answers[id]; });
+    state.marked = state.marked.filter(id => !ids.includes(id));
+  } else {
+    state.answers = {};
+    state.marked = [];
+  }
+  state.currentIndex = 0;
+  applyFilter(true);
+  if (!document.getElementById('section-analysis').classList.contains('hidden')) {
+    renderAnalysis();
+  }
+  closeResetModal();
+}
+
+function setupKeyboard() {
+  const numMap = { '1': 'a', '2': 'b', '3': 'c', '4': 'd' };
+  document.addEventListener('keydown', (e) => {
+    if (document.getElementById('section-quiz').classList.contains('hidden')) return;
+    if (!document.getElementById('resetModal').classList.contains('hidden')) return;
+    if (['INPUT', 'SELECT', 'TEXTAREA'].includes(e.target.tagName)) return;
+
+    const k = e.key.toLowerCase();
+    if (k === 'arrowright') nextQuestion();
+    else if (k === 'arrowleft') prevQuestion();
+    else if (k === 'm') toggleMarkReview();
+    else if (numMap[k] || ['a', 'b', 'c', 'd'].includes(k)) {
+      const choice = numMap[k] || k;
+      const q = filteredQuestions[state.currentIndex];
+      if (q && !state.answers[q.id]) selectAnswer(q.id, choice);
+    }
+  });
+}
+
+window.onload = init;
+</script>
+</body>
+</html>
